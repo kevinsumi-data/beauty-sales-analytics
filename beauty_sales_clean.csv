@@ -1,0 +1,1001 @@
+Order_ID,Date,Product,Category,Price,Quantity,Customer_ID,Region,Sales_Channel,Total_Sales,Month,Weekday,Year_Month
+1,2025-01-01,Shampoo,Cuidado Personal,138,1,1581,Arequipa,Tienda,138,January,Wednesday,2025-01
+2,2025-01-02,Loción,Cuidado Personal,68,1,1680,Arequipa,Catálogo,68,January,Thursday,2025-01
+3,2025-01-03,Labial,Cuidado Personal,123,1,1271,Lima,Online,123,January,Friday,2025-01
+4,2025-01-04,Loción,Cuidado Personal,80,1,1579,Lima,Tienda,80,January,Saturday,2025-01
+5,2025-01-05,Loción,Cuidado Personal,142,1,1866,Arequipa,Tienda,142,January,Sunday,2025-01
+6,2025-01-06,Crema Facial,Belleza,28,3,1251,Cusco,Online,84,January,Monday,2025-01
+7,2025-01-07,Labial,Cuidado Personal,25,4,1559,Trujillo,Online,100,January,Tuesday,2025-01
+8,2025-01-08,Labial,Belleza,92,2,1695,Trujillo,Catálogo,184,January,Wednesday,2025-01
+9,2025-01-09,Labial,Cuidado Personal,122,3,1831,Lima,Catálogo,366,January,Thursday,2025-01
+10,2025-01-10,Loción,Belleza,60,4,1698,Cusco,Catálogo,240,January,Friday,2025-01
+11,2025-01-11,Shampoo,Cuidado Personal,133,1,1089,Arequipa,Online,133,January,Saturday,2025-01
+12,2025-01-12,Labial,Belleza,27,4,1445,Lima,Tienda,108,January,Sunday,2025-01
+13,2025-01-13,Loción,Cuidado Personal,91,4,1331,Cusco,Tienda,364,January,Monday,2025-01
+14,2025-01-14,Crema Facial,Belleza,111,1,1138,Cusco,Catálogo,111,January,Tuesday,2025-01
+15,2025-01-15,Shampoo,Cuidado Personal,81,1,1356,Cusco,Online,81,January,Wednesday,2025-01
+16,2025-01-16,Crema Facial,Belleza,103,1,1600,Arequipa,Tienda,103,January,Thursday,2025-01
+17,2025-01-17,Shampoo,Cuidado Personal,81,2,1273,Arequipa,Catálogo,162,January,Friday,2025-01
+18,2025-01-18,Loción,Belleza,130,1,1018,Trujillo,Tienda,130,January,Saturday,2025-01
+19,2025-01-19,Perfume,Belleza,146,2,1982,Trujillo,Tienda,292,January,Sunday,2025-01
+20,2025-01-20,Shampoo,Cuidado Personal,26,1,1310,Cusco,Online,26,January,Monday,2025-01
+21,2025-01-21,Crema Facial,Cuidado Personal,103,2,1869,Cusco,Online,206,January,Tuesday,2025-01
+22,2025-01-22,Loción,Belleza,77,4,1885,Arequipa,Tienda,308,January,Wednesday,2025-01
+23,2025-01-23,Shampoo,Cuidado Personal,41,3,1977,Trujillo,Catálogo,123,January,Thursday,2025-01
+24,2025-01-24,Perfume,Belleza,146,4,1153,Cusco,Online,584,January,Friday,2025-01
+25,2025-01-25,Perfume,Belleza,22,4,1389,Trujillo,Tienda,88,January,Saturday,2025-01
+26,2025-01-26,Labial,Belleza,146,1,1259,Trujillo,Online,146,January,Sunday,2025-01
+27,2025-01-27,Labial,Cuidado Personal,60,2,1619,Cusco,Online,120,January,Monday,2025-01
+28,2025-01-28,Crema Facial,Belleza,125,3,1882,Arequipa,Online,375,January,Tuesday,2025-01
+29,2025-01-29,Shampoo,Belleza,33,1,1796,Cusco,Tienda,33,January,Wednesday,2025-01
+30,2025-01-30,Shampoo,Cuidado Personal,31,1,1570,Cusco,Catálogo,31,January,Thursday,2025-01
+31,2025-01-31,Labial,Cuidado Personal,106,1,1124,Trujillo,Catálogo,106,January,Friday,2025-01
+32,2025-02-01,Shampoo,Cuidado Personal,31,4,1353,Cusco,Catálogo,124,February,Saturday,2025-02
+33,2025-02-02,Shampoo,Cuidado Personal,44,2,1272,Arequipa,Online,88,February,Sunday,2025-02
+34,2025-02-03,Perfume,Belleza,64,2,1618,Cusco,Tienda,128,February,Monday,2025-02
+35,2025-02-04,Labial,Belleza,141,3,1810,Arequipa,Online,423,February,Tuesday,2025-02
+36,2025-02-05,Loción,Belleza,74,2,1244,Arequipa,Catálogo,148,February,Wednesday,2025-02
+37,2025-02-06,Labial,Belleza,119,2,1847,Trujillo,Catálogo,238,February,Thursday,2025-02
+38,2025-02-07,Loción,Cuidado Personal,138,1,1449,Lima,Tienda,138,February,Friday,2025-02
+39,2025-02-08,Perfume,Belleza,72,1,1929,Lima,Online,72,February,Saturday,2025-02
+40,2025-02-09,Crema Facial,Belleza,51,4,1246,Trujillo,Catálogo,204,February,Sunday,2025-02
+41,2025-02-10,Shampoo,Cuidado Personal,70,1,1519,Cusco,Tienda,70,February,Monday,2025-02
+42,2025-02-11,Perfume,Belleza,63,1,1140,Trujillo,Online,63,February,Tuesday,2025-02
+43,2025-02-12,Shampoo,Belleza,101,1,1361,Arequipa,Online,101,February,Wednesday,2025-02
+44,2025-02-13,Crema Facial,Belleza,56,1,1007,Lima,Catálogo,56,February,Thursday,2025-02
+45,2025-02-14,Crema Facial,Belleza,115,4,1477,Trujillo,Catálogo,460,February,Friday,2025-02
+46,2025-02-15,Perfume,Belleza,75,1,1351,Cusco,Online,75,February,Saturday,2025-02
+47,2025-02-16,Crema Facial,Belleza,124,3,1995,Trujillo,Online,372,February,Sunday,2025-02
+48,2025-02-17,Loción,Cuidado Personal,78,3,1494,Lima,Catálogo,234,February,Monday,2025-02
+49,2025-02-18,Crema Facial,Cuidado Personal,54,3,1605,Trujillo,Online,162,February,Tuesday,2025-02
+50,2025-02-19,Shampoo,Belleza,112,3,1832,Trujillo,Catálogo,336,February,Wednesday,2025-02
+51,2025-02-20,Shampoo,Belleza,116,1,1426,Lima,Online,116,February,Thursday,2025-02
+52,2025-02-21,Shampoo,Cuidado Personal,95,3,1038,Arequipa,Catálogo,285,February,Friday,2025-02
+53,2025-02-22,Shampoo,Belleza,68,1,1592,Arequipa,Tienda,68,February,Saturday,2025-02
+54,2025-02-23,Loción,Belleza,113,4,1186,Lima,Catálogo,452,February,Sunday,2025-02
+55,2025-02-24,Labial,Belleza,43,3,1595,Trujillo,Catálogo,129,February,Monday,2025-02
+56,2025-02-25,Perfume,Cuidado Personal,56,2,1599,Lima,Tienda,112,February,Tuesday,2025-02
+57,2025-02-26,Shampoo,Belleza,23,3,1753,Arequipa,Online,69,February,Wednesday,2025-02
+58,2025-02-27,Crema Facial,Cuidado Personal,127,3,1853,Cusco,Tienda,381,February,Thursday,2025-02
+59,2025-02-28,Shampoo,Belleza,145,1,1092,Trujillo,Catálogo,145,February,Friday,2025-02
+60,2025-03-01,Crema Facial,Cuidado Personal,39,3,1085,Arequipa,Online,117,March,Saturday,2025-03
+61,2025-03-02,Crema Facial,Cuidado Personal,69,2,1043,Trujillo,Tienda,138,March,Sunday,2025-03
+62,2025-03-03,Shampoo,Belleza,115,1,1136,Lima,Online,115,March,Monday,2025-03
+63,2025-03-04,Loción,Cuidado Personal,124,1,1420,Cusco,Online,124,March,Tuesday,2025-03
+64,2025-03-05,Crema Facial,Belleza,136,4,1073,Lima,Tienda,544,March,Wednesday,2025-03
+65,2025-03-06,Crema Facial,Cuidado Personal,117,4,1547,Cusco,Online,468,March,Thursday,2025-03
+66,2025-03-07,Shampoo,Belleza,85,3,1612,Trujillo,Tienda,255,March,Friday,2025-03
+67,2025-03-08,Crema Facial,Belleza,98,4,1987,Trujillo,Catálogo,392,March,Saturday,2025-03
+68,2025-03-09,Crema Facial,Cuidado Personal,25,4,1511,Lima,Online,100,March,Sunday,2025-03
+69,2025-03-10,Shampoo,Belleza,58,4,1155,Cusco,Catálogo,232,March,Monday,2025-03
+70,2025-03-11,Shampoo,Belleza,134,1,1937,Cusco,Catálogo,134,March,Tuesday,2025-03
+71,2025-03-12,Perfume,Cuidado Personal,144,1,1254,Trujillo,Online,144,March,Wednesday,2025-03
+72,2025-03-13,Loción,Belleza,31,1,1170,Lima,Tienda,31,March,Thursday,2025-03
+73,2025-03-14,Loción,Belleza,37,4,1980,Cusco,Online,148,March,Friday,2025-03
+74,2025-03-15,Crema Facial,Cuidado Personal,59,1,1727,Trujillo,Catálogo,59,March,Saturday,2025-03
+75,2025-03-16,Loción,Cuidado Personal,40,4,1169,Arequipa,Catálogo,160,March,Sunday,2025-03
+76,2025-03-17,Crema Facial,Belleza,118,1,1763,Lima,Tienda,118,March,Monday,2025-03
+77,2025-03-18,Perfume,Belleza,45,1,1871,Arequipa,Online,45,March,Tuesday,2025-03
+78,2025-03-19,Shampoo,Cuidado Personal,27,2,1321,Lima,Catálogo,54,March,Wednesday,2025-03
+79,2025-03-20,Shampoo,Cuidado Personal,119,3,1566,Trujillo,Catálogo,357,March,Thursday,2025-03
+80,2025-03-21,Shampoo,Belleza,106,4,1455,Cusco,Catálogo,424,March,Friday,2025-03
+81,2025-03-22,Loción,Cuidado Personal,61,2,1943,Cusco,Tienda,122,March,Saturday,2025-03
+82,2025-03-23,Perfume,Belleza,33,1,1602,Cusco,Catálogo,33,March,Sunday,2025-03
+83,2025-03-24,Loción,Belleza,97,4,1789,Lima,Catálogo,388,March,Monday,2025-03
+84,2025-03-25,Loción,Belleza,21,1,1612,Trujillo,Online,21,March,Tuesday,2025-03
+85,2025-03-26,Perfume,Belleza,138,3,1154,Arequipa,Online,414,March,Wednesday,2025-03
+86,2025-03-27,Perfume,Belleza,56,2,1888,Trujillo,Catálogo,112,March,Thursday,2025-03
+87,2025-03-28,Perfume,Cuidado Personal,88,3,1348,Arequipa,Catálogo,264,March,Friday,2025-03
+88,2025-03-29,Perfume,Cuidado Personal,60,2,1450,Lima,Online,120,March,Saturday,2025-03
+89,2025-03-30,Shampoo,Cuidado Personal,81,1,1875,Lima,Tienda,81,March,Sunday,2025-03
+90,2025-03-31,Labial,Cuidado Personal,79,3,1652,Arequipa,Tienda,237,March,Monday,2025-03
+91,2025-04-01,Labial,Belleza,144,3,1172,Arequipa,Tienda,432,April,Tuesday,2025-04
+92,2025-04-02,Perfume,Belleza,130,1,1009,Arequipa,Tienda,130,April,Wednesday,2025-04
+93,2025-04-03,Labial,Belleza,33,3,1739,Trujillo,Tienda,99,April,Thursday,2025-04
+94,2025-04-04,Labial,Belleza,103,4,1264,Arequipa,Tienda,412,April,Friday,2025-04
+95,2025-04-05,Perfume,Cuidado Personal,149,2,1437,Lima,Tienda,298,April,Saturday,2025-04
+96,2025-04-06,Labial,Belleza,89,2,1759,Lima,Tienda,178,April,Sunday,2025-04
+97,2025-04-07,Loción,Belleza,142,2,1246,Cusco,Online,284,April,Monday,2025-04
+98,2025-04-08,Crema Facial,Cuidado Personal,108,4,1666,Arequipa,Tienda,432,April,Tuesday,2025-04
+99,2025-04-09,Crema Facial,Cuidado Personal,47,2,1545,Trujillo,Tienda,94,April,Wednesday,2025-04
+100,2025-04-10,Perfume,Cuidado Personal,85,1,1498,Trujillo,Tienda,85,April,Thursday,2025-04
+101,2025-04-11,Shampoo,Cuidado Personal,24,3,1128,Trujillo,Catálogo,72,April,Friday,2025-04
+102,2025-04-12,Perfume,Belleza,64,4,1671,Cusco,Online,256,April,Saturday,2025-04
+103,2025-04-13,Shampoo,Belleza,66,2,1600,Lima,Online,132,April,Sunday,2025-04
+104,2025-04-14,Crema Facial,Cuidado Personal,50,1,1604,Trujillo,Online,50,April,Monday,2025-04
+105,2025-04-15,Perfume,Belleza,29,3,1326,Lima,Tienda,87,April,Tuesday,2025-04
+106,2025-04-16,Loción,Belleza,137,3,1752,Cusco,Tienda,411,April,Wednesday,2025-04
+107,2025-04-17,Labial,Belleza,33,4,1834,Arequipa,Catálogo,132,April,Thursday,2025-04
+108,2025-04-18,Shampoo,Cuidado Personal,99,4,1979,Arequipa,Online,396,April,Friday,2025-04
+109,2025-04-19,Labial,Belleza,112,4,1403,Arequipa,Tienda,448,April,Saturday,2025-04
+110,2025-04-20,Labial,Cuidado Personal,29,1,1628,Trujillo,Online,29,April,Sunday,2025-04
+111,2025-04-21,Perfume,Belleza,95,1,1605,Arequipa,Catálogo,95,April,Monday,2025-04
+112,2025-04-22,Labial,Belleza,113,4,1674,Trujillo,Catálogo,452,April,Tuesday,2025-04
+113,2025-04-23,Loción,Belleza,124,2,1610,Cusco,Catálogo,248,April,Wednesday,2025-04
+114,2025-04-24,Labial,Cuidado Personal,20,3,1624,Cusco,Online,60,April,Thursday,2025-04
+115,2025-04-25,Perfume,Belleza,39,3,1358,Trujillo,Tienda,117,April,Friday,2025-04
+116,2025-04-26,Loción,Cuidado Personal,27,1,1602,Lima,Tienda,27,April,Saturday,2025-04
+117,2025-04-27,Crema Facial,Cuidado Personal,20,3,1857,Arequipa,Catálogo,60,April,Sunday,2025-04
+118,2025-04-28,Labial,Cuidado Personal,76,2,1717,Arequipa,Tienda,152,April,Monday,2025-04
+119,2025-04-29,Perfume,Belleza,83,3,1016,Arequipa,Catálogo,249,April,Tuesday,2025-04
+120,2025-04-30,Crema Facial,Belleza,137,1,1273,Trujillo,Online,137,April,Wednesday,2025-04
+121,2025-05-01,Crema Facial,Belleza,47,1,1684,Cusco,Catálogo,47,May,Thursday,2025-05
+122,2025-05-02,Shampoo,Belleza,140,2,1115,Arequipa,Online,280,May,Friday,2025-05
+123,2025-05-03,Loción,Cuidado Personal,126,2,1860,Cusco,Catálogo,252,May,Saturday,2025-05
+124,2025-05-04,Labial,Cuidado Personal,68,3,1979,Arequipa,Tienda,204,May,Sunday,2025-05
+125,2025-05-05,Perfume,Cuidado Personal,139,3,1692,Arequipa,Tienda,417,May,Monday,2025-05
+126,2025-05-06,Shampoo,Belleza,63,1,1090,Trujillo,Catálogo,63,May,Tuesday,2025-05
+127,2025-05-07,Loción,Cuidado Personal,75,2,1081,Lima,Tienda,150,May,Wednesday,2025-05
+128,2025-05-08,Shampoo,Belleza,130,2,1323,Trujillo,Tienda,260,May,Thursday,2025-05
+129,2025-05-09,Loción,Cuidado Personal,127,2,1960,Arequipa,Tienda,254,May,Friday,2025-05
+130,2025-05-10,Loción,Belleza,133,3,1113,Arequipa,Online,399,May,Saturday,2025-05
+131,2025-05-11,Labial,Belleza,97,2,1768,Lima,Tienda,194,May,Sunday,2025-05
+132,2025-05-12,Loción,Cuidado Personal,149,1,1057,Cusco,Online,149,May,Monday,2025-05
+133,2025-05-13,Shampoo,Cuidado Personal,56,1,1153,Cusco,Catálogo,56,May,Tuesday,2025-05
+134,2025-05-14,Loción,Cuidado Personal,39,3,1876,Arequipa,Tienda,117,May,Wednesday,2025-05
+135,2025-05-15,Labial,Cuidado Personal,45,4,1403,Cusco,Tienda,180,May,Thursday,2025-05
+136,2025-05-16,Labial,Belleza,48,3,1627,Arequipa,Tienda,144,May,Friday,2025-05
+137,2025-05-17,Shampoo,Cuidado Personal,20,4,1854,Lima,Catálogo,80,May,Saturday,2025-05
+138,2025-05-18,Crema Facial,Cuidado Personal,138,2,1265,Lima,Online,276,May,Sunday,2025-05
+139,2025-05-19,Crema Facial,Cuidado Personal,54,3,1314,Arequipa,Online,162,May,Monday,2025-05
+140,2025-05-20,Loción,Belleza,78,1,1714,Lima,Tienda,78,May,Tuesday,2025-05
+141,2025-05-21,Perfume,Belleza,88,2,1040,Trujillo,Catálogo,176,May,Wednesday,2025-05
+142,2025-05-22,Loción,Cuidado Personal,31,1,1104,Trujillo,Catálogo,31,May,Thursday,2025-05
+143,2025-05-23,Shampoo,Belleza,39,2,1900,Lima,Catálogo,78,May,Friday,2025-05
+144,2025-05-24,Shampoo,Cuidado Personal,62,3,1889,Arequipa,Catálogo,186,May,Saturday,2025-05
+145,2025-05-25,Shampoo,Belleza,145,4,1192,Arequipa,Catálogo,580,May,Sunday,2025-05
+146,2025-05-26,Shampoo,Belleza,69,2,1400,Lima,Online,138,May,Monday,2025-05
+147,2025-05-27,Shampoo,Belleza,48,4,1277,Cusco,Online,192,May,Tuesday,2025-05
+148,2025-05-28,Labial,Belleza,58,2,1353,Trujillo,Online,116,May,Wednesday,2025-05
+149,2025-05-29,Crema Facial,Cuidado Personal,57,1,1748,Cusco,Tienda,57,May,Thursday,2025-05
+150,2025-05-30,Shampoo,Cuidado Personal,103,1,1936,Arequipa,Catálogo,103,May,Friday,2025-05
+151,2025-05-31,Perfume,Cuidado Personal,147,2,1732,Arequipa,Tienda,294,May,Saturday,2025-05
+152,2025-06-01,Perfume,Belleza,145,4,1579,Cusco,Catálogo,580,June,Sunday,2025-06
+153,2025-06-02,Perfume,Cuidado Personal,64,3,1708,Lima,Online,192,June,Monday,2025-06
+154,2025-06-03,Perfume,Cuidado Personal,71,3,1255,Cusco,Tienda,213,June,Tuesday,2025-06
+155,2025-06-04,Labial,Cuidado Personal,99,1,1650,Cusco,Online,99,June,Wednesday,2025-06
+156,2025-06-05,Perfume,Belleza,143,3,1823,Trujillo,Catálogo,429,June,Thursday,2025-06
+157,2025-06-06,Shampoo,Belleza,138,1,1946,Trujillo,Catálogo,138,June,Friday,2025-06
+158,2025-06-07,Loción,Belleza,27,3,1660,Cusco,Catálogo,81,June,Saturday,2025-06
+159,2025-06-08,Perfume,Cuidado Personal,104,2,1098,Cusco,Online,208,June,Sunday,2025-06
+160,2025-06-09,Labial,Cuidado Personal,148,1,1587,Arequipa,Catálogo,148,June,Monday,2025-06
+161,2025-06-10,Labial,Cuidado Personal,27,1,1281,Trujillo,Online,27,June,Tuesday,2025-06
+162,2025-06-11,Perfume,Belleza,115,2,1882,Trujillo,Tienda,230,June,Wednesday,2025-06
+163,2025-06-12,Loción,Belleza,121,1,1402,Arequipa,Catálogo,121,June,Thursday,2025-06
+164,2025-06-13,Perfume,Cuidado Personal,24,3,1108,Lima,Catálogo,72,June,Friday,2025-06
+165,2025-06-14,Labial,Belleza,105,3,1699,Trujillo,Catálogo,315,June,Saturday,2025-06
+166,2025-06-15,Crema Facial,Belleza,53,1,1198,Trujillo,Tienda,53,June,Sunday,2025-06
+167,2025-06-16,Shampoo,Belleza,74,3,1302,Lima,Catálogo,222,June,Monday,2025-06
+168,2025-06-17,Labial,Belleza,138,4,1326,Trujillo,Online,552,June,Tuesday,2025-06
+169,2025-06-18,Perfume,Cuidado Personal,133,1,1153,Trujillo,Online,133,June,Wednesday,2025-06
+170,2025-06-19,Shampoo,Belleza,45,2,1551,Lima,Catálogo,90,June,Thursday,2025-06
+171,2025-06-20,Perfume,Belleza,66,4,1644,Lima,Catálogo,264,June,Friday,2025-06
+172,2025-06-21,Perfume,Belleza,132,1,1404,Cusco,Tienda,132,June,Saturday,2025-06
+173,2025-06-22,Crema Facial,Belleza,95,2,1461,Arequipa,Tienda,190,June,Sunday,2025-06
+174,2025-06-23,Shampoo,Cuidado Personal,91,3,1131,Arequipa,Tienda,273,June,Monday,2025-06
+175,2025-06-24,Shampoo,Cuidado Personal,108,2,1790,Lima,Catálogo,216,June,Tuesday,2025-06
+176,2025-06-25,Crema Facial,Belleza,65,4,1873,Lima,Tienda,260,June,Wednesday,2025-06
+177,2025-06-26,Labial,Belleza,52,3,1083,Trujillo,Tienda,156,June,Thursday,2025-06
+178,2025-06-27,Perfume,Belleza,20,1,1398,Cusco,Online,20,June,Friday,2025-06
+179,2025-06-28,Loción,Belleza,50,3,1753,Cusco,Tienda,150,June,Saturday,2025-06
+180,2025-06-29,Perfume,Belleza,72,1,1627,Lima,Online,72,June,Sunday,2025-06
+181,2025-06-30,Perfume,Belleza,67,1,1108,Trujillo,Online,67,June,Monday,2025-06
+182,2025-07-01,Labial,Cuidado Personal,88,2,1220,Trujillo,Tienda,176,July,Tuesday,2025-07
+183,2025-07-02,Perfume,Belleza,124,2,1903,Arequipa,Online,248,July,Wednesday,2025-07
+184,2025-07-03,Crema Facial,Cuidado Personal,109,2,1552,Arequipa,Catálogo,218,July,Thursday,2025-07
+185,2025-07-04,Crema Facial,Cuidado Personal,82,4,1367,Trujillo,Catálogo,328,July,Friday,2025-07
+186,2025-07-05,Shampoo,Belleza,92,4,1146,Arequipa,Tienda,368,July,Saturday,2025-07
+187,2025-07-06,Loción,Cuidado Personal,108,2,1111,Lima,Catálogo,216,July,Sunday,2025-07
+188,2025-07-07,Perfume,Cuidado Personal,32,4,1614,Trujillo,Online,128,July,Monday,2025-07
+189,2025-07-08,Perfume,Cuidado Personal,92,3,1557,Arequipa,Catálogo,276,July,Tuesday,2025-07
+190,2025-07-09,Labial,Cuidado Personal,96,3,1923,Cusco,Tienda,288,July,Wednesday,2025-07
+191,2025-07-10,Crema Facial,Cuidado Personal,87,4,1493,Trujillo,Tienda,348,July,Thursday,2025-07
+192,2025-07-11,Loción,Cuidado Personal,117,4,1504,Trujillo,Online,468,July,Friday,2025-07
+193,2025-07-12,Shampoo,Belleza,144,3,1474,Cusco,Tienda,432,July,Saturday,2025-07
+194,2025-07-13,Crema Facial,Cuidado Personal,121,1,1835,Lima,Catálogo,121,July,Sunday,2025-07
+195,2025-07-14,Shampoo,Cuidado Personal,121,3,1889,Cusco,Tienda,363,July,Monday,2025-07
+196,2025-07-15,Labial,Cuidado Personal,38,3,1270,Trujillo,Online,114,July,Tuesday,2025-07
+197,2025-07-16,Labial,Belleza,101,4,1994,Lima,Tienda,404,July,Wednesday,2025-07
+198,2025-07-17,Perfume,Cuidado Personal,42,3,1420,Arequipa,Catálogo,126,July,Thursday,2025-07
+199,2025-07-18,Loción,Belleza,102,4,1896,Arequipa,Online,408,July,Friday,2025-07
+200,2025-07-19,Shampoo,Cuidado Personal,128,4,1706,Arequipa,Catálogo,512,July,Saturday,2025-07
+201,2025-07-20,Crema Facial,Belleza,94,2,1366,Trujillo,Online,188,July,Sunday,2025-07
+202,2025-07-21,Labial,Belleza,148,3,1279,Cusco,Tienda,444,July,Monday,2025-07
+203,2025-07-22,Perfume,Cuidado Personal,107,1,1282,Lima,Online,107,July,Tuesday,2025-07
+204,2025-07-23,Perfume,Cuidado Personal,73,2,1039,Arequipa,Online,146,July,Wednesday,2025-07
+205,2025-07-24,Shampoo,Belleza,108,4,1958,Lima,Tienda,432,July,Thursday,2025-07
+206,2025-07-25,Labial,Cuidado Personal,84,4,1188,Trujillo,Catálogo,336,July,Friday,2025-07
+207,2025-07-26,Loción,Belleza,95,1,1163,Arequipa,Tienda,95,July,Saturday,2025-07
+208,2025-07-27,Labial,Belleza,79,4,1993,Trujillo,Online,316,July,Sunday,2025-07
+209,2025-07-28,Shampoo,Belleza,112,3,1988,Cusco,Tienda,336,July,Monday,2025-07
+210,2025-07-29,Shampoo,Belleza,68,2,1535,Trujillo,Online,136,July,Tuesday,2025-07
+211,2025-07-30,Labial,Belleza,54,4,1535,Trujillo,Tienda,216,July,Wednesday,2025-07
+212,2025-07-31,Shampoo,Cuidado Personal,121,4,1003,Cusco,Tienda,484,July,Thursday,2025-07
+213,2025-08-01,Labial,Belleza,30,1,1834,Lima,Catálogo,30,August,Friday,2025-08
+214,2025-08-02,Crema Facial,Belleza,118,3,1289,Cusco,Online,354,August,Saturday,2025-08
+215,2025-08-03,Labial,Cuidado Personal,129,4,1952,Cusco,Catálogo,516,August,Sunday,2025-08
+216,2025-08-04,Labial,Belleza,93,1,1432,Trujillo,Online,93,August,Monday,2025-08
+217,2025-08-05,Shampoo,Cuidado Personal,28,4,1470,Lima,Tienda,112,August,Tuesday,2025-08
+218,2025-08-06,Shampoo,Cuidado Personal,22,1,1180,Arequipa,Online,22,August,Wednesday,2025-08
+219,2025-08-07,Perfume,Cuidado Personal,104,1,1247,Cusco,Catálogo,104,August,Thursday,2025-08
+220,2025-08-08,Perfume,Belleza,45,3,1627,Lima,Catálogo,135,August,Friday,2025-08
+221,2025-08-09,Crema Facial,Belleza,91,4,1278,Cusco,Catálogo,364,August,Saturday,2025-08
+222,2025-08-10,Perfume,Belleza,67,3,1876,Cusco,Online,201,August,Sunday,2025-08
+223,2025-08-11,Labial,Cuidado Personal,136,1,1580,Cusco,Catálogo,136,August,Monday,2025-08
+224,2025-08-12,Shampoo,Belleza,31,2,1862,Cusco,Catálogo,62,August,Tuesday,2025-08
+225,2025-08-13,Perfume,Cuidado Personal,67,4,1253,Trujillo,Catálogo,268,August,Wednesday,2025-08
+226,2025-08-14,Perfume,Belleza,56,2,1180,Lima,Tienda,112,August,Thursday,2025-08
+227,2025-08-15,Crema Facial,Cuidado Personal,63,4,1829,Lima,Tienda,252,August,Friday,2025-08
+228,2025-08-16,Crema Facial,Belleza,34,3,1680,Lima,Online,102,August,Saturday,2025-08
+229,2025-08-17,Labial,Belleza,62,3,1824,Cusco,Online,186,August,Sunday,2025-08
+230,2025-08-18,Shampoo,Belleza,106,3,1508,Trujillo,Catálogo,318,August,Monday,2025-08
+231,2025-08-19,Crema Facial,Cuidado Personal,89,3,1760,Cusco,Tienda,267,August,Tuesday,2025-08
+232,2025-08-20,Perfume,Cuidado Personal,65,3,1699,Cusco,Catálogo,195,August,Wednesday,2025-08
+233,2025-08-21,Shampoo,Belleza,127,2,1565,Lima,Catálogo,254,August,Thursday,2025-08
+234,2025-08-22,Shampoo,Belleza,142,3,1325,Cusco,Tienda,426,August,Friday,2025-08
+235,2025-08-23,Perfume,Cuidado Personal,40,1,1356,Arequipa,Tienda,40,August,Saturday,2025-08
+236,2025-08-24,Crema Facial,Cuidado Personal,126,1,1824,Cusco,Tienda,126,August,Sunday,2025-08
+237,2025-08-25,Perfume,Cuidado Personal,99,2,1649,Arequipa,Online,198,August,Monday,2025-08
+238,2025-08-26,Shampoo,Belleza,66,4,1679,Cusco,Online,264,August,Tuesday,2025-08
+239,2025-08-27,Loción,Cuidado Personal,136,1,1390,Trujillo,Catálogo,136,August,Wednesday,2025-08
+240,2025-08-28,Loción,Belleza,143,4,1614,Trujillo,Online,572,August,Thursday,2025-08
+241,2025-08-29,Labial,Cuidado Personal,44,2,1933,Lima,Tienda,88,August,Friday,2025-08
+242,2025-08-30,Perfume,Belleza,55,4,1084,Cusco,Tienda,220,August,Saturday,2025-08
+243,2025-08-31,Perfume,Cuidado Personal,70,4,1316,Arequipa,Online,280,August,Sunday,2025-08
+244,2025-09-01,Labial,Cuidado Personal,34,4,1211,Arequipa,Catálogo,136,September,Monday,2025-09
+245,2025-09-02,Labial,Cuidado Personal,87,4,1514,Cusco,Catálogo,348,September,Tuesday,2025-09
+246,2025-09-03,Labial,Cuidado Personal,40,2,1383,Arequipa,Online,80,September,Wednesday,2025-09
+247,2025-09-04,Shampoo,Cuidado Personal,38,1,1690,Trujillo,Catálogo,38,September,Thursday,2025-09
+248,2025-09-05,Perfume,Belleza,53,3,1341,Arequipa,Catálogo,159,September,Friday,2025-09
+249,2025-09-06,Shampoo,Cuidado Personal,97,4,1814,Lima,Catálogo,388,September,Saturday,2025-09
+250,2025-09-07,Labial,Cuidado Personal,144,1,1963,Trujillo,Tienda,144,September,Sunday,2025-09
+251,2025-09-08,Perfume,Cuidado Personal,136,1,1987,Trujillo,Tienda,136,September,Monday,2025-09
+252,2025-09-09,Shampoo,Belleza,71,2,1843,Trujillo,Online,142,September,Tuesday,2025-09
+253,2025-09-10,Shampoo,Cuidado Personal,46,1,1037,Cusco,Tienda,46,September,Wednesday,2025-09
+254,2025-09-11,Labial,Belleza,54,2,1510,Cusco,Catálogo,108,September,Thursday,2025-09
+255,2025-09-12,Perfume,Cuidado Personal,125,4,1419,Trujillo,Tienda,500,September,Friday,2025-09
+256,2025-09-13,Labial,Cuidado Personal,21,4,1750,Cusco,Online,84,September,Saturday,2025-09
+257,2025-09-14,Perfume,Belleza,96,3,1168,Arequipa,Tienda,288,September,Sunday,2025-09
+258,2025-09-15,Loción,Cuidado Personal,109,3,1964,Cusco,Catálogo,327,September,Monday,2025-09
+259,2025-09-16,Crema Facial,Belleza,108,3,1908,Cusco,Catálogo,324,September,Tuesday,2025-09
+260,2025-09-17,Crema Facial,Belleza,113,1,1342,Trujillo,Online,113,September,Wednesday,2025-09
+261,2025-09-18,Crema Facial,Cuidado Personal,26,4,1825,Lima,Tienda,104,September,Thursday,2025-09
+262,2025-09-19,Labial,Belleza,114,2,1305,Lima,Tienda,228,September,Friday,2025-09
+263,2025-09-20,Loción,Cuidado Personal,127,3,1541,Lima,Tienda,381,September,Saturday,2025-09
+264,2025-09-21,Perfume,Cuidado Personal,93,2,1701,Arequipa,Catálogo,186,September,Sunday,2025-09
+265,2025-09-22,Shampoo,Belleza,58,2,1868,Cusco,Online,116,September,Monday,2025-09
+266,2025-09-23,Perfume,Belleza,90,3,1536,Lima,Tienda,270,September,Tuesday,2025-09
+267,2025-09-24,Shampoo,Belleza,75,4,1111,Trujillo,Catálogo,300,September,Wednesday,2025-09
+268,2025-09-25,Perfume,Belleza,61,3,1410,Lima,Catálogo,183,September,Thursday,2025-09
+269,2025-09-26,Loción,Cuidado Personal,55,2,1946,Lima,Catálogo,110,September,Friday,2025-09
+270,2025-09-27,Shampoo,Cuidado Personal,103,3,1205,Cusco,Tienda,309,September,Saturday,2025-09
+271,2025-09-28,Labial,Belleza,137,2,1184,Cusco,Tienda,274,September,Sunday,2025-09
+272,2025-09-29,Perfume,Cuidado Personal,26,2,1381,Cusco,Tienda,52,September,Monday,2025-09
+273,2025-09-30,Perfume,Cuidado Personal,73,3,1495,Arequipa,Tienda,219,September,Tuesday,2025-09
+274,2025-10-01,Shampoo,Cuidado Personal,148,1,1378,Arequipa,Tienda,148,October,Wednesday,2025-10
+275,2025-10-02,Labial,Cuidado Personal,139,3,1046,Lima,Tienda,417,October,Thursday,2025-10
+276,2025-10-03,Labial,Belleza,125,1,1885,Cusco,Tienda,125,October,Friday,2025-10
+277,2025-10-04,Loción,Belleza,66,2,1739,Lima,Tienda,132,October,Saturday,2025-10
+278,2025-10-05,Labial,Cuidado Personal,142,2,1550,Trujillo,Tienda,284,October,Sunday,2025-10
+279,2025-10-06,Labial,Belleza,138,1,1527,Trujillo,Catálogo,138,October,Monday,2025-10
+280,2025-10-07,Labial,Belleza,137,2,1503,Cusco,Tienda,274,October,Tuesday,2025-10
+281,2025-10-08,Crema Facial,Belleza,40,1,1021,Cusco,Online,40,October,Wednesday,2025-10
+282,2025-10-09,Loción,Cuidado Personal,45,1,1212,Trujillo,Catálogo,45,October,Thursday,2025-10
+283,2025-10-10,Perfume,Cuidado Personal,28,2,1309,Cusco,Tienda,56,October,Friday,2025-10
+284,2025-10-11,Shampoo,Cuidado Personal,34,4,1660,Arequipa,Online,136,October,Saturday,2025-10
+285,2025-10-12,Perfume,Belleza,29,1,1967,Arequipa,Tienda,29,October,Sunday,2025-10
+286,2025-10-13,Loción,Cuidado Personal,141,3,1752,Cusco,Online,423,October,Monday,2025-10
+287,2025-10-14,Shampoo,Cuidado Personal,140,3,1271,Trujillo,Online,420,October,Tuesday,2025-10
+288,2025-10-15,Loción,Belleza,144,2,1570,Lima,Online,288,October,Wednesday,2025-10
+289,2025-10-16,Labial,Cuidado Personal,91,4,1798,Cusco,Online,364,October,Thursday,2025-10
+290,2025-10-17,Shampoo,Cuidado Personal,68,2,1937,Cusco,Catálogo,136,October,Friday,2025-10
+291,2025-10-18,Labial,Belleza,110,4,1201,Lima,Catálogo,440,October,Saturday,2025-10
+292,2025-10-19,Perfume,Belleza,56,1,1031,Cusco,Online,56,October,Sunday,2025-10
+293,2025-10-20,Perfume,Belleza,87,1,1442,Lima,Tienda,87,October,Monday,2025-10
+294,2025-10-21,Shampoo,Cuidado Personal,69,1,1161,Trujillo,Online,69,October,Tuesday,2025-10
+295,2025-10-22,Shampoo,Cuidado Personal,38,1,1766,Arequipa,Catálogo,38,October,Wednesday,2025-10
+296,2025-10-23,Loción,Cuidado Personal,119,3,1253,Trujillo,Tienda,357,October,Thursday,2025-10
+297,2025-10-24,Loción,Belleza,79,3,1520,Arequipa,Catálogo,237,October,Friday,2025-10
+298,2025-10-25,Labial,Belleza,108,2,1976,Lima,Catálogo,216,October,Saturday,2025-10
+299,2025-10-26,Shampoo,Cuidado Personal,88,4,1650,Arequipa,Tienda,352,October,Sunday,2025-10
+300,2025-10-27,Perfume,Cuidado Personal,68,1,1479,Trujillo,Online,68,October,Monday,2025-10
+301,2025-10-28,Loción,Belleza,127,1,1009,Arequipa,Online,127,October,Tuesday,2025-10
+302,2025-10-29,Loción,Belleza,138,4,1725,Lima,Online,552,October,Wednesday,2025-10
+303,2025-10-30,Perfume,Belleza,56,4,1504,Arequipa,Online,224,October,Thursday,2025-10
+304,2025-10-31,Loción,Belleza,30,2,1784,Cusco,Tienda,60,October,Friday,2025-10
+305,2025-11-01,Labial,Cuidado Personal,97,4,1835,Trujillo,Tienda,388,November,Saturday,2025-11
+306,2025-11-02,Shampoo,Belleza,96,1,1559,Cusco,Tienda,96,November,Sunday,2025-11
+307,2025-11-03,Perfume,Cuidado Personal,21,1,1435,Lima,Catálogo,21,November,Monday,2025-11
+308,2025-11-04,Shampoo,Cuidado Personal,83,1,1110,Arequipa,Tienda,83,November,Tuesday,2025-11
+309,2025-11-05,Loción,Cuidado Personal,54,1,1152,Cusco,Online,54,November,Wednesday,2025-11
+310,2025-11-06,Loción,Belleza,26,1,1634,Cusco,Catálogo,26,November,Thursday,2025-11
+311,2025-11-07,Perfume,Belleza,104,2,1916,Arequipa,Online,208,November,Friday,2025-11
+312,2025-11-08,Labial,Belleza,86,1,1868,Arequipa,Online,86,November,Saturday,2025-11
+313,2025-11-09,Crema Facial,Belleza,61,2,1101,Trujillo,Tienda,122,November,Sunday,2025-11
+314,2025-11-10,Perfume,Cuidado Personal,137,1,1752,Cusco,Tienda,137,November,Monday,2025-11
+315,2025-11-11,Crema Facial,Belleza,144,3,1832,Cusco,Online,432,November,Tuesday,2025-11
+316,2025-11-12,Crema Facial,Belleza,43,3,1190,Lima,Online,129,November,Wednesday,2025-11
+317,2025-11-13,Labial,Cuidado Personal,65,3,1728,Trujillo,Catálogo,195,November,Thursday,2025-11
+318,2025-11-14,Crema Facial,Belleza,38,3,1562,Lima,Tienda,114,November,Friday,2025-11
+319,2025-11-15,Crema Facial,Cuidado Personal,87,2,1803,Cusco,Catálogo,174,November,Saturday,2025-11
+320,2025-11-16,Labial,Cuidado Personal,121,2,1080,Lima,Catálogo,242,November,Sunday,2025-11
+321,2025-11-17,Crema Facial,Cuidado Personal,61,4,1488,Cusco,Catálogo,244,November,Monday,2025-11
+322,2025-11-18,Crema Facial,Cuidado Personal,51,1,1894,Cusco,Online,51,November,Tuesday,2025-11
+323,2025-11-19,Crema Facial,Cuidado Personal,128,3,1087,Lima,Catálogo,384,November,Wednesday,2025-11
+324,2025-11-20,Perfume,Cuidado Personal,55,2,1193,Lima,Catálogo,110,November,Thursday,2025-11
+325,2025-11-21,Perfume,Cuidado Personal,116,1,1103,Arequipa,Online,116,November,Friday,2025-11
+326,2025-11-22,Perfume,Cuidado Personal,92,1,1782,Arequipa,Tienda,92,November,Saturday,2025-11
+327,2025-11-23,Labial,Belleza,116,2,1095,Arequipa,Tienda,232,November,Sunday,2025-11
+328,2025-11-24,Loción,Belleza,142,3,1422,Cusco,Catálogo,426,November,Monday,2025-11
+329,2025-11-25,Crema Facial,Belleza,89,4,1890,Lima,Online,356,November,Tuesday,2025-11
+330,2025-11-26,Crema Facial,Belleza,32,1,1197,Trujillo,Tienda,32,November,Wednesday,2025-11
+331,2025-11-27,Labial,Cuidado Personal,68,4,1000,Cusco,Catálogo,272,November,Thursday,2025-11
+332,2025-11-28,Crema Facial,Belleza,79,3,1406,Trujillo,Catálogo,237,November,Friday,2025-11
+333,2025-11-29,Perfume,Cuidado Personal,149,3,1377,Lima,Online,447,November,Saturday,2025-11
+334,2025-11-30,Loción,Belleza,24,4,1166,Cusco,Catálogo,96,November,Sunday,2025-11
+335,2025-12-01,Shampoo,Belleza,46,3,1508,Trujillo,Tienda,138,December,Monday,2025-12
+336,2025-12-02,Crema Facial,Belleza,27,1,1637,Trujillo,Online,27,December,Tuesday,2025-12
+337,2025-12-03,Perfume,Cuidado Personal,69,4,1312,Arequipa,Tienda,276,December,Wednesday,2025-12
+338,2025-12-04,Shampoo,Belleza,86,3,1592,Arequipa,Tienda,258,December,Thursday,2025-12
+339,2025-12-05,Loción,Cuidado Personal,63,4,1417,Arequipa,Tienda,252,December,Friday,2025-12
+340,2025-12-06,Shampoo,Cuidado Personal,144,1,1762,Cusco,Catálogo,144,December,Saturday,2025-12
+341,2025-12-07,Perfume,Belleza,77,3,1680,Lima,Catálogo,231,December,Sunday,2025-12
+342,2025-12-08,Shampoo,Belleza,22,1,1476,Lima,Tienda,22,December,Monday,2025-12
+343,2025-12-09,Labial,Belleza,105,3,1072,Arequipa,Tienda,315,December,Tuesday,2025-12
+344,2025-12-10,Shampoo,Cuidado Personal,89,2,1140,Arequipa,Online,178,December,Wednesday,2025-12
+345,2025-12-11,Crema Facial,Belleza,149,3,1581,Arequipa,Online,447,December,Thursday,2025-12
+346,2025-12-12,Crema Facial,Cuidado Personal,21,4,1261,Trujillo,Catálogo,84,December,Friday,2025-12
+347,2025-12-13,Labial,Cuidado Personal,121,3,1339,Arequipa,Catálogo,363,December,Saturday,2025-12
+348,2025-12-14,Perfume,Belleza,54,1,1307,Trujillo,Online,54,December,Sunday,2025-12
+349,2025-12-15,Crema Facial,Belleza,117,1,1244,Lima,Tienda,117,December,Monday,2025-12
+350,2025-12-16,Loción,Cuidado Personal,49,3,1514,Cusco,Catálogo,147,December,Tuesday,2025-12
+351,2025-12-17,Crema Facial,Cuidado Personal,135,4,1336,Cusco,Tienda,540,December,Wednesday,2025-12
+352,2025-12-18,Crema Facial,Cuidado Personal,27,2,1574,Cusco,Online,54,December,Thursday,2025-12
+353,2025-12-19,Perfume,Belleza,63,4,1560,Cusco,Catálogo,252,December,Friday,2025-12
+354,2025-12-20,Shampoo,Cuidado Personal,55,2,1075,Trujillo,Catálogo,110,December,Saturday,2025-12
+355,2025-12-21,Crema Facial,Belleza,96,1,1879,Trujillo,Online,96,December,Sunday,2025-12
+356,2025-12-22,Labial,Cuidado Personal,50,4,1174,Arequipa,Catálogo,200,December,Monday,2025-12
+357,2025-12-23,Shampoo,Cuidado Personal,66,2,1108,Trujillo,Online,132,December,Tuesday,2025-12
+358,2025-12-24,Loción,Belleza,74,3,1182,Arequipa,Catálogo,222,December,Wednesday,2025-12
+359,2025-12-25,Perfume,Cuidado Personal,125,1,1191,Arequipa,Online,125,December,Thursday,2025-12
+360,2025-12-26,Loción,Belleza,140,3,1064,Cusco,Catálogo,420,December,Friday,2025-12
+361,2025-12-27,Shampoo,Belleza,74,1,1848,Trujillo,Tienda,74,December,Saturday,2025-12
+362,2025-12-28,Shampoo,Cuidado Personal,31,4,1962,Trujillo,Tienda,124,December,Sunday,2025-12
+363,2025-12-29,Shampoo,Belleza,22,4,1473,Arequipa,Tienda,88,December,Monday,2025-12
+364,2025-12-30,Loción,Belleza,49,1,1782,Arequipa,Catálogo,49,December,Tuesday,2025-12
+365,2025-12-31,Shampoo,Cuidado Personal,42,1,1099,Lima,Catálogo,42,December,Wednesday,2025-12
+366,2026-01-01,Loción,Belleza,111,1,1543,Lima,Tienda,111,January,Thursday,2026-01
+367,2026-01-02,Shampoo,Belleza,134,4,1863,Arequipa,Tienda,536,January,Friday,2026-01
+368,2026-01-03,Labial,Belleza,123,2,1127,Lima,Online,246,January,Saturday,2026-01
+369,2026-01-04,Shampoo,Cuidado Personal,137,3,1451,Lima,Online,411,January,Sunday,2026-01
+370,2026-01-05,Loción,Belleza,24,3,1913,Arequipa,Online,72,January,Monday,2026-01
+371,2026-01-06,Crema Facial,Cuidado Personal,123,4,1368,Arequipa,Tienda,492,January,Tuesday,2026-01
+372,2026-01-07,Shampoo,Cuidado Personal,127,3,1850,Trujillo,Tienda,381,January,Wednesday,2026-01
+373,2026-01-08,Crema Facial,Belleza,84,1,1042,Arequipa,Tienda,84,January,Thursday,2026-01
+374,2026-01-09,Labial,Belleza,140,2,1883,Arequipa,Online,280,January,Friday,2026-01
+375,2026-01-10,Perfume,Belleza,49,3,1418,Cusco,Catálogo,147,January,Saturday,2026-01
+376,2026-01-11,Labial,Cuidado Personal,103,2,1487,Trujillo,Tienda,206,January,Sunday,2026-01
+377,2026-01-12,Shampoo,Belleza,51,1,1077,Trujillo,Catálogo,51,January,Monday,2026-01
+378,2026-01-13,Crema Facial,Belleza,35,3,1825,Trujillo,Catálogo,105,January,Tuesday,2026-01
+379,2026-01-14,Crema Facial,Belleza,57,4,1800,Cusco,Catálogo,228,January,Wednesday,2026-01
+380,2026-01-15,Loción,Belleza,55,2,1269,Arequipa,Online,110,January,Thursday,2026-01
+381,2026-01-16,Crema Facial,Belleza,133,1,1673,Trujillo,Catálogo,133,January,Friday,2026-01
+382,2026-01-17,Loción,Cuidado Personal,85,2,1700,Trujillo,Tienda,170,January,Saturday,2026-01
+383,2026-01-18,Perfume,Cuidado Personal,124,3,1758,Lima,Online,372,January,Sunday,2026-01
+384,2026-01-19,Shampoo,Belleza,104,3,1899,Trujillo,Tienda,312,January,Monday,2026-01
+385,2026-01-20,Loción,Belleza,21,4,1727,Arequipa,Tienda,84,January,Tuesday,2026-01
+386,2026-01-21,Perfume,Belleza,94,1,1314,Arequipa,Online,94,January,Wednesday,2026-01
+387,2026-01-22,Crema Facial,Belleza,86,1,1924,Lima,Tienda,86,January,Thursday,2026-01
+388,2026-01-23,Crema Facial,Cuidado Personal,74,4,1850,Trujillo,Tienda,296,January,Friday,2026-01
+389,2026-01-24,Perfume,Belleza,25,4,1901,Trujillo,Online,100,January,Saturday,2026-01
+390,2026-01-25,Crema Facial,Cuidado Personal,105,1,1888,Trujillo,Tienda,105,January,Sunday,2026-01
+391,2026-01-26,Perfume,Cuidado Personal,79,2,1992,Cusco,Catálogo,158,January,Monday,2026-01
+392,2026-01-27,Loción,Belleza,120,2,1944,Trujillo,Tienda,240,January,Tuesday,2026-01
+393,2026-01-28,Loción,Cuidado Personal,31,4,1167,Arequipa,Catálogo,124,January,Wednesday,2026-01
+394,2026-01-29,Perfume,Cuidado Personal,68,2,1338,Arequipa,Tienda,136,January,Thursday,2026-01
+395,2026-01-30,Loción,Cuidado Personal,61,1,1192,Cusco,Online,61,January,Friday,2026-01
+396,2026-01-31,Loción,Cuidado Personal,101,3,1452,Cusco,Online,303,January,Saturday,2026-01
+397,2026-02-01,Loción,Belleza,54,3,1282,Trujillo,Tienda,162,February,Sunday,2026-02
+398,2026-02-02,Labial,Belleza,86,2,1335,Lima,Online,172,February,Monday,2026-02
+399,2026-02-03,Shampoo,Cuidado Personal,99,4,1389,Cusco,Tienda,396,February,Tuesday,2026-02
+400,2026-02-04,Crema Facial,Belleza,26,4,1999,Cusco,Online,104,February,Wednesday,2026-02
+401,2026-02-05,Labial,Belleza,33,4,1524,Trujillo,Catálogo,132,February,Thursday,2026-02
+402,2026-02-06,Loción,Belleza,92,4,1239,Trujillo,Tienda,368,February,Friday,2026-02
+403,2026-02-07,Perfume,Belleza,85,4,1831,Cusco,Catálogo,340,February,Saturday,2026-02
+404,2026-02-08,Loción,Belleza,110,2,1957,Lima,Catálogo,220,February,Sunday,2026-02
+405,2026-02-09,Shampoo,Cuidado Personal,149,3,1482,Cusco,Tienda,447,February,Monday,2026-02
+406,2026-02-10,Loción,Belleza,39,3,1658,Trujillo,Catálogo,117,February,Tuesday,2026-02
+407,2026-02-11,Perfume,Belleza,29,2,1715,Trujillo,Tienda,58,February,Wednesday,2026-02
+408,2026-02-12,Shampoo,Belleza,44,4,1591,Cusco,Catálogo,176,February,Thursday,2026-02
+409,2026-02-13,Loción,Belleza,44,2,1890,Lima,Tienda,88,February,Friday,2026-02
+410,2026-02-14,Shampoo,Cuidado Personal,73,3,1554,Cusco,Tienda,219,February,Saturday,2026-02
+411,2026-02-15,Crema Facial,Cuidado Personal,52,1,1457,Cusco,Online,52,February,Sunday,2026-02
+412,2026-02-16,Crema Facial,Cuidado Personal,114,2,1088,Trujillo,Tienda,228,February,Monday,2026-02
+413,2026-02-17,Loción,Cuidado Personal,33,4,1659,Lima,Tienda,132,February,Tuesday,2026-02
+414,2026-02-18,Shampoo,Belleza,84,3,1094,Arequipa,Catálogo,252,February,Wednesday,2026-02
+415,2026-02-19,Perfume,Cuidado Personal,129,3,1451,Lima,Tienda,387,February,Thursday,2026-02
+416,2026-02-20,Loción,Belleza,99,3,1427,Cusco,Online,297,February,Friday,2026-02
+417,2026-02-21,Crema Facial,Belleza,73,3,1150,Cusco,Catálogo,219,February,Saturday,2026-02
+418,2026-02-22,Crema Facial,Belleza,144,4,1513,Cusco,Catálogo,576,February,Sunday,2026-02
+419,2026-02-23,Loción,Belleza,44,1,1375,Lima,Online,44,February,Monday,2026-02
+420,2026-02-24,Shampoo,Belleza,136,3,1021,Trujillo,Catálogo,408,February,Tuesday,2026-02
+421,2026-02-25,Crema Facial,Cuidado Personal,44,2,1882,Cusco,Catálogo,88,February,Wednesday,2026-02
+422,2026-02-26,Shampoo,Cuidado Personal,98,1,1312,Cusco,Catálogo,98,February,Thursday,2026-02
+423,2026-02-27,Crema Facial,Cuidado Personal,87,3,1996,Lima,Catálogo,261,February,Friday,2026-02
+424,2026-02-28,Crema Facial,Cuidado Personal,31,1,1839,Arequipa,Online,31,February,Saturday,2026-02
+425,2026-03-01,Labial,Belleza,51,2,1518,Arequipa,Online,102,March,Sunday,2026-03
+426,2026-03-02,Crema Facial,Cuidado Personal,147,3,1205,Trujillo,Catálogo,441,March,Monday,2026-03
+427,2026-03-03,Perfume,Belleza,115,2,1951,Trujillo,Catálogo,230,March,Tuesday,2026-03
+428,2026-03-04,Loción,Cuidado Personal,111,4,1374,Cusco,Online,444,March,Wednesday,2026-03
+429,2026-03-05,Loción,Belleza,50,3,1450,Lima,Online,150,March,Thursday,2026-03
+430,2026-03-06,Shampoo,Belleza,97,3,1625,Cusco,Online,291,March,Friday,2026-03
+431,2026-03-07,Crema Facial,Cuidado Personal,39,3,1783,Trujillo,Catálogo,117,March,Saturday,2026-03
+432,2026-03-08,Perfume,Belleza,79,3,1594,Lima,Catálogo,237,March,Sunday,2026-03
+433,2026-03-09,Shampoo,Belleza,112,4,1178,Lima,Tienda,448,March,Monday,2026-03
+434,2026-03-10,Labial,Cuidado Personal,62,3,1209,Trujillo,Online,186,March,Tuesday,2026-03
+435,2026-03-11,Shampoo,Belleza,149,1,1499,Arequipa,Catálogo,149,March,Wednesday,2026-03
+436,2026-03-12,Shampoo,Cuidado Personal,79,3,1463,Arequipa,Online,237,March,Thursday,2026-03
+437,2026-03-13,Crema Facial,Cuidado Personal,50,4,1839,Lima,Catálogo,200,March,Friday,2026-03
+438,2026-03-14,Labial,Cuidado Personal,24,3,1123,Cusco,Online,72,March,Saturday,2026-03
+439,2026-03-15,Shampoo,Belleza,29,1,1992,Arequipa,Catálogo,29,March,Sunday,2026-03
+440,2026-03-16,Perfume,Belleza,108,4,1112,Cusco,Tienda,432,March,Monday,2026-03
+441,2026-03-17,Perfume,Belleza,149,4,1011,Arequipa,Tienda,596,March,Tuesday,2026-03
+442,2026-03-18,Loción,Cuidado Personal,145,1,1125,Arequipa,Online,145,March,Wednesday,2026-03
+443,2026-03-19,Labial,Belleza,30,1,1564,Cusco,Catálogo,30,March,Thursday,2026-03
+444,2026-03-20,Labial,Cuidado Personal,75,1,1330,Trujillo,Catálogo,75,March,Friday,2026-03
+445,2026-03-21,Loción,Cuidado Personal,102,1,1900,Arequipa,Online,102,March,Saturday,2026-03
+446,2026-03-22,Shampoo,Belleza,118,1,1282,Arequipa,Catálogo,118,March,Sunday,2026-03
+447,2026-03-23,Labial,Cuidado Personal,92,4,1139,Cusco,Online,368,March,Monday,2026-03
+448,2026-03-24,Perfume,Belleza,134,4,1400,Trujillo,Catálogo,536,March,Tuesday,2026-03
+449,2026-03-25,Perfume,Belleza,26,3,1901,Arequipa,Online,78,March,Wednesday,2026-03
+450,2026-03-26,Crema Facial,Belleza,99,3,1096,Arequipa,Catálogo,297,March,Thursday,2026-03
+451,2026-03-27,Labial,Belleza,116,2,1516,Trujillo,Online,232,March,Friday,2026-03
+452,2026-03-28,Shampoo,Belleza,23,3,1568,Arequipa,Catálogo,69,March,Saturday,2026-03
+453,2026-03-29,Loción,Cuidado Personal,23,3,1923,Trujillo,Tienda,69,March,Sunday,2026-03
+454,2026-03-30,Loción,Cuidado Personal,122,1,1845,Trujillo,Catálogo,122,March,Monday,2026-03
+455,2026-03-31,Shampoo,Cuidado Personal,59,1,1068,Cusco,Online,59,March,Tuesday,2026-03
+456,2026-04-01,Crema Facial,Belleza,36,3,1117,Lima,Tienda,108,April,Wednesday,2026-04
+457,2026-04-02,Loción,Belleza,120,2,1887,Trujillo,Catálogo,240,April,Thursday,2026-04
+458,2026-04-03,Labial,Belleza,122,1,1058,Cusco,Tienda,122,April,Friday,2026-04
+459,2026-04-04,Crema Facial,Cuidado Personal,143,3,1032,Lima,Catálogo,429,April,Saturday,2026-04
+460,2026-04-05,Labial,Belleza,71,3,1317,Arequipa,Tienda,213,April,Sunday,2026-04
+461,2026-04-06,Perfume,Cuidado Personal,71,4,1049,Lima,Online,284,April,Monday,2026-04
+462,2026-04-07,Crema Facial,Cuidado Personal,143,2,1879,Trujillo,Catálogo,286,April,Tuesday,2026-04
+463,2026-04-08,Loción,Belleza,82,4,1488,Trujillo,Catálogo,328,April,Wednesday,2026-04
+464,2026-04-09,Crema Facial,Belleza,135,2,1018,Trujillo,Online,270,April,Thursday,2026-04
+465,2026-04-10,Crema Facial,Cuidado Personal,81,1,1725,Trujillo,Tienda,81,April,Friday,2026-04
+466,2026-04-11,Crema Facial,Belleza,26,2,1196,Trujillo,Online,52,April,Saturday,2026-04
+467,2026-04-12,Crema Facial,Cuidado Personal,111,3,1890,Cusco,Online,333,April,Sunday,2026-04
+468,2026-04-13,Labial,Belleza,33,3,1449,Trujillo,Tienda,99,April,Monday,2026-04
+469,2026-04-14,Perfume,Belleza,105,2,1989,Cusco,Online,210,April,Tuesday,2026-04
+470,2026-04-15,Shampoo,Cuidado Personal,149,2,1558,Arequipa,Catálogo,298,April,Wednesday,2026-04
+471,2026-04-16,Crema Facial,Belleza,81,2,1678,Trujillo,Catálogo,162,April,Thursday,2026-04
+472,2026-04-17,Loción,Cuidado Personal,98,4,1451,Trujillo,Catálogo,392,April,Friday,2026-04
+473,2026-04-18,Crema Facial,Belleza,77,2,1288,Lima,Online,154,April,Saturday,2026-04
+474,2026-04-19,Loción,Cuidado Personal,139,1,1140,Arequipa,Catálogo,139,April,Sunday,2026-04
+475,2026-04-20,Labial,Cuidado Personal,84,4,1083,Trujillo,Catálogo,336,April,Monday,2026-04
+476,2026-04-21,Loción,Belleza,32,4,1693,Trujillo,Catálogo,128,April,Tuesday,2026-04
+477,2026-04-22,Shampoo,Cuidado Personal,101,2,1390,Arequipa,Catálogo,202,April,Wednesday,2026-04
+478,2026-04-23,Perfume,Belleza,71,1,1590,Cusco,Catálogo,71,April,Thursday,2026-04
+479,2026-04-24,Loción,Belleza,136,4,1214,Trujillo,Catálogo,544,April,Friday,2026-04
+480,2026-04-25,Loción,Belleza,45,3,1525,Lima,Online,135,April,Saturday,2026-04
+481,2026-04-26,Perfume,Cuidado Personal,53,4,1214,Trujillo,Catálogo,212,April,Sunday,2026-04
+482,2026-04-27,Shampoo,Cuidado Personal,71,2,1402,Lima,Catálogo,142,April,Monday,2026-04
+483,2026-04-28,Crema Facial,Belleza,131,1,1127,Lima,Tienda,131,April,Tuesday,2026-04
+484,2026-04-29,Loción,Belleza,101,2,1821,Trujillo,Online,202,April,Wednesday,2026-04
+485,2026-04-30,Perfume,Cuidado Personal,61,3,1476,Trujillo,Online,183,April,Thursday,2026-04
+486,2026-05-01,Labial,Belleza,40,3,1759,Lima,Online,120,May,Friday,2026-05
+487,2026-05-02,Perfume,Belleza,61,3,1403,Arequipa,Online,183,May,Saturday,2026-05
+488,2026-05-03,Labial,Cuidado Personal,132,2,1028,Arequipa,Catálogo,264,May,Sunday,2026-05
+489,2026-05-04,Shampoo,Belleza,124,4,1791,Trujillo,Catálogo,496,May,Monday,2026-05
+490,2026-05-05,Crema Facial,Cuidado Personal,36,2,1337,Cusco,Tienda,72,May,Tuesday,2026-05
+491,2026-05-06,Perfume,Belleza,139,1,1830,Arequipa,Tienda,139,May,Wednesday,2026-05
+492,2026-05-07,Loción,Cuidado Personal,148,4,1713,Trujillo,Online,592,May,Thursday,2026-05
+493,2026-05-08,Shampoo,Belleza,149,3,1360,Arequipa,Tienda,447,May,Friday,2026-05
+494,2026-05-09,Perfume,Belleza,79,2,1568,Cusco,Tienda,158,May,Saturday,2026-05
+495,2026-05-10,Loción,Cuidado Personal,67,3,1391,Trujillo,Online,201,May,Sunday,2026-05
+496,2026-05-11,Perfume,Belleza,48,3,1217,Cusco,Online,144,May,Monday,2026-05
+497,2026-05-12,Labial,Cuidado Personal,116,1,1573,Trujillo,Tienda,116,May,Tuesday,2026-05
+498,2026-05-13,Perfume,Belleza,29,4,1668,Cusco,Catálogo,116,May,Wednesday,2026-05
+499,2026-05-14,Perfume,Cuidado Personal,77,1,1201,Arequipa,Tienda,77,May,Thursday,2026-05
+500,2026-05-15,Perfume,Cuidado Personal,40,1,1016,Arequipa,Tienda,40,May,Friday,2026-05
+501,2026-05-16,Shampoo,Cuidado Personal,47,1,1321,Cusco,Catálogo,47,May,Saturday,2026-05
+502,2026-05-17,Perfume,Cuidado Personal,53,3,1517,Cusco,Catálogo,159,May,Sunday,2026-05
+503,2026-05-18,Loción,Belleza,27,1,1569,Cusco,Online,27,May,Monday,2026-05
+504,2026-05-19,Labial,Belleza,98,1,1324,Trujillo,Online,98,May,Tuesday,2026-05
+505,2026-05-20,Labial,Cuidado Personal,106,4,1411,Arequipa,Tienda,424,May,Wednesday,2026-05
+506,2026-05-21,Perfume,Cuidado Personal,107,4,1317,Trujillo,Catálogo,428,May,Thursday,2026-05
+507,2026-05-22,Shampoo,Cuidado Personal,88,1,1680,Arequipa,Online,88,May,Friday,2026-05
+508,2026-05-23,Shampoo,Belleza,106,4,1964,Lima,Tienda,424,May,Saturday,2026-05
+509,2026-05-24,Loción,Belleza,120,4,1081,Trujillo,Catálogo,480,May,Sunday,2026-05
+510,2026-05-25,Perfume,Belleza,27,1,1473,Arequipa,Tienda,27,May,Monday,2026-05
+511,2026-05-26,Labial,Belleza,96,3,1467,Arequipa,Online,288,May,Tuesday,2026-05
+512,2026-05-27,Shampoo,Cuidado Personal,106,1,1424,Trujillo,Online,106,May,Wednesday,2026-05
+513,2026-05-28,Perfume,Cuidado Personal,62,4,1944,Trujillo,Catálogo,248,May,Thursday,2026-05
+514,2026-05-29,Shampoo,Cuidado Personal,148,3,1730,Arequipa,Tienda,444,May,Friday,2026-05
+515,2026-05-30,Shampoo,Belleza,128,2,1688,Trujillo,Catálogo,256,May,Saturday,2026-05
+516,2026-05-31,Labial,Belleza,36,3,1203,Cusco,Online,108,May,Sunday,2026-05
+517,2026-06-01,Crema Facial,Belleza,40,4,1582,Trujillo,Online,160,June,Monday,2026-06
+518,2026-06-02,Loción,Cuidado Personal,77,3,1386,Trujillo,Tienda,231,June,Tuesday,2026-06
+519,2026-06-03,Loción,Cuidado Personal,129,1,1777,Trujillo,Tienda,129,June,Wednesday,2026-06
+520,2026-06-04,Labial,Belleza,47,2,1097,Arequipa,Tienda,94,June,Thursday,2026-06
+521,2026-06-05,Shampoo,Cuidado Personal,70,2,1344,Cusco,Catálogo,140,June,Friday,2026-06
+522,2026-06-06,Perfume,Belleza,24,2,1802,Lima,Tienda,48,June,Saturday,2026-06
+523,2026-06-07,Shampoo,Belleza,24,4,1207,Lima,Tienda,96,June,Sunday,2026-06
+524,2026-06-08,Labial,Cuidado Personal,113,4,1513,Cusco,Online,452,June,Monday,2026-06
+525,2026-06-09,Loción,Belleza,115,2,1635,Cusco,Online,230,June,Tuesday,2026-06
+526,2026-06-10,Shampoo,Cuidado Personal,27,3,1791,Cusco,Tienda,81,June,Wednesday,2026-06
+527,2026-06-11,Loción,Belleza,83,2,1585,Arequipa,Tienda,166,June,Thursday,2026-06
+528,2026-06-12,Perfume,Cuidado Personal,57,3,1165,Lima,Online,171,June,Friday,2026-06
+529,2026-06-13,Loción,Cuidado Personal,130,3,1021,Cusco,Tienda,390,June,Saturday,2026-06
+530,2026-06-14,Loción,Cuidado Personal,131,4,1153,Arequipa,Catálogo,524,June,Sunday,2026-06
+531,2026-06-15,Crema Facial,Belleza,100,3,1938,Lima,Catálogo,300,June,Monday,2026-06
+532,2026-06-16,Crema Facial,Belleza,123,2,1438,Trujillo,Catálogo,246,June,Tuesday,2026-06
+533,2026-06-17,Crema Facial,Cuidado Personal,92,4,1294,Arequipa,Tienda,368,June,Wednesday,2026-06
+534,2026-06-18,Loción,Cuidado Personal,68,1,1218,Lima,Online,68,June,Thursday,2026-06
+535,2026-06-19,Labial,Belleza,55,1,1668,Arequipa,Tienda,55,June,Friday,2026-06
+536,2026-06-20,Loción,Belleza,145,4,1494,Lima,Tienda,580,June,Saturday,2026-06
+537,2026-06-21,Labial,Belleza,87,2,1229,Lima,Online,174,June,Sunday,2026-06
+538,2026-06-22,Labial,Cuidado Personal,97,1,1019,Trujillo,Online,97,June,Monday,2026-06
+539,2026-06-23,Crema Facial,Belleza,124,1,1986,Arequipa,Online,124,June,Tuesday,2026-06
+540,2026-06-24,Shampoo,Belleza,141,3,1552,Cusco,Catálogo,423,June,Wednesday,2026-06
+541,2026-06-25,Perfume,Cuidado Personal,138,3,1949,Trujillo,Tienda,414,June,Thursday,2026-06
+542,2026-06-26,Crema Facial,Belleza,133,2,1147,Trujillo,Online,266,June,Friday,2026-06
+543,2026-06-27,Crema Facial,Belleza,29,4,1107,Lima,Tienda,116,June,Saturday,2026-06
+544,2026-06-28,Shampoo,Belleza,110,2,1402,Cusco,Catálogo,220,June,Sunday,2026-06
+545,2026-06-29,Perfume,Cuidado Personal,21,4,1595,Arequipa,Catálogo,84,June,Monday,2026-06
+546,2026-06-30,Loción,Cuidado Personal,137,1,1482,Cusco,Online,137,June,Tuesday,2026-06
+547,2026-07-01,Loción,Cuidado Personal,32,3,1366,Cusco,Online,96,July,Wednesday,2026-07
+548,2026-07-02,Crema Facial,Cuidado Personal,114,2,1833,Cusco,Tienda,228,July,Thursday,2026-07
+549,2026-07-03,Perfume,Cuidado Personal,51,2,1413,Cusco,Online,102,July,Friday,2026-07
+550,2026-07-04,Crema Facial,Cuidado Personal,51,4,1308,Cusco,Tienda,204,July,Saturday,2026-07
+551,2026-07-05,Labial,Cuidado Personal,143,4,1801,Lima,Online,572,July,Sunday,2026-07
+552,2026-07-06,Crema Facial,Belleza,30,2,1917,Lima,Tienda,60,July,Monday,2026-07
+553,2026-07-07,Crema Facial,Belleza,29,4,1834,Trujillo,Tienda,116,July,Tuesday,2026-07
+554,2026-07-08,Loción,Cuidado Personal,34,2,1133,Lima,Tienda,68,July,Wednesday,2026-07
+555,2026-07-09,Loción,Belleza,36,2,1718,Trujillo,Tienda,72,July,Thursday,2026-07
+556,2026-07-10,Loción,Belleza,78,2,1282,Trujillo,Catálogo,156,July,Friday,2026-07
+557,2026-07-11,Labial,Cuidado Personal,97,1,1777,Arequipa,Tienda,97,July,Saturday,2026-07
+558,2026-07-12,Loción,Belleza,143,4,1072,Cusco,Online,572,July,Sunday,2026-07
+559,2026-07-13,Perfume,Belleza,133,3,1480,Lima,Catálogo,399,July,Monday,2026-07
+560,2026-07-14,Shampoo,Belleza,41,3,1351,Arequipa,Catálogo,123,July,Tuesday,2026-07
+561,2026-07-15,Perfume,Belleza,51,4,1559,Lima,Tienda,204,July,Wednesday,2026-07
+562,2026-07-16,Perfume,Belleza,132,2,1325,Trujillo,Catálogo,264,July,Thursday,2026-07
+563,2026-07-17,Loción,Cuidado Personal,139,3,1744,Lima,Tienda,417,July,Friday,2026-07
+564,2026-07-18,Shampoo,Cuidado Personal,141,3,1442,Cusco,Online,423,July,Saturday,2026-07
+565,2026-07-19,Shampoo,Cuidado Personal,51,4,1099,Trujillo,Tienda,204,July,Sunday,2026-07
+566,2026-07-20,Shampoo,Belleza,138,3,1058,Trujillo,Catálogo,414,July,Monday,2026-07
+567,2026-07-21,Labial,Cuidado Personal,58,2,1507,Arequipa,Online,116,July,Tuesday,2026-07
+568,2026-07-22,Loción,Belleza,31,4,1257,Cusco,Tienda,124,July,Wednesday,2026-07
+569,2026-07-23,Shampoo,Belleza,37,2,1412,Trujillo,Online,74,July,Thursday,2026-07
+570,2026-07-24,Labial,Belleza,145,3,1451,Cusco,Online,435,July,Friday,2026-07
+571,2026-07-25,Crema Facial,Belleza,65,3,1064,Lima,Catálogo,195,July,Saturday,2026-07
+572,2026-07-26,Crema Facial,Cuidado Personal,123,2,1594,Cusco,Online,246,July,Sunday,2026-07
+573,2026-07-27,Labial,Cuidado Personal,105,1,1153,Trujillo,Catálogo,105,July,Monday,2026-07
+574,2026-07-28,Labial,Belleza,108,3,1984,Arequipa,Online,324,July,Tuesday,2026-07
+575,2026-07-29,Loción,Cuidado Personal,41,1,1265,Trujillo,Tienda,41,July,Wednesday,2026-07
+576,2026-07-30,Loción,Belleza,111,3,1820,Cusco,Online,333,July,Thursday,2026-07
+577,2026-07-31,Crema Facial,Cuidado Personal,48,1,1078,Cusco,Tienda,48,July,Friday,2026-07
+578,2026-08-01,Shampoo,Cuidado Personal,32,1,1314,Trujillo,Tienda,32,August,Saturday,2026-08
+579,2026-08-02,Crema Facial,Belleza,21,1,1661,Cusco,Online,21,August,Sunday,2026-08
+580,2026-08-03,Shampoo,Cuidado Personal,48,2,1946,Lima,Tienda,96,August,Monday,2026-08
+581,2026-08-04,Shampoo,Belleza,46,1,1559,Trujillo,Online,46,August,Tuesday,2026-08
+582,2026-08-05,Loción,Cuidado Personal,69,1,1916,Arequipa,Online,69,August,Wednesday,2026-08
+583,2026-08-06,Perfume,Belleza,114,1,1890,Trujillo,Tienda,114,August,Thursday,2026-08
+584,2026-08-07,Perfume,Belleza,107,3,1247,Lima,Tienda,321,August,Friday,2026-08
+585,2026-08-08,Labial,Cuidado Personal,63,1,1789,Lima,Catálogo,63,August,Saturday,2026-08
+586,2026-08-09,Loción,Cuidado Personal,41,3,1867,Lima,Tienda,123,August,Sunday,2026-08
+587,2026-08-10,Shampoo,Belleza,116,1,1609,Lima,Catálogo,116,August,Monday,2026-08
+588,2026-08-11,Perfume,Cuidado Personal,22,1,1413,Lima,Tienda,22,August,Tuesday,2026-08
+589,2026-08-12,Shampoo,Cuidado Personal,137,2,1024,Arequipa,Online,274,August,Wednesday,2026-08
+590,2026-08-13,Perfume,Belleza,38,3,1283,Cusco,Tienda,114,August,Thursday,2026-08
+591,2026-08-14,Perfume,Belleza,42,1,1448,Lima,Online,42,August,Friday,2026-08
+592,2026-08-15,Perfume,Cuidado Personal,49,3,1880,Lima,Online,147,August,Saturday,2026-08
+593,2026-08-16,Loción,Belleza,58,3,1300,Trujillo,Online,174,August,Sunday,2026-08
+594,2026-08-17,Crema Facial,Belleza,127,4,1067,Arequipa,Catálogo,508,August,Monday,2026-08
+595,2026-08-18,Shampoo,Belleza,130,2,1006,Arequipa,Tienda,260,August,Tuesday,2026-08
+596,2026-08-19,Loción,Cuidado Personal,44,2,1816,Cusco,Online,88,August,Wednesday,2026-08
+597,2026-08-20,Loción,Cuidado Personal,147,2,1136,Arequipa,Online,294,August,Thursday,2026-08
+598,2026-08-21,Loción,Belleza,130,4,1163,Trujillo,Catálogo,520,August,Friday,2026-08
+599,2026-08-22,Loción,Cuidado Personal,125,4,1082,Trujillo,Tienda,500,August,Saturday,2026-08
+600,2026-08-23,Loción,Belleza,91,2,1896,Cusco,Tienda,182,August,Sunday,2026-08
+601,2026-08-24,Labial,Cuidado Personal,148,4,1649,Trujillo,Catálogo,592,August,Monday,2026-08
+602,2026-08-25,Shampoo,Belleza,127,4,1419,Lima,Catálogo,508,August,Tuesday,2026-08
+603,2026-08-26,Loción,Belleza,24,4,1072,Lima,Tienda,96,August,Wednesday,2026-08
+604,2026-08-27,Shampoo,Cuidado Personal,22,2,1236,Trujillo,Catálogo,44,August,Thursday,2026-08
+605,2026-08-28,Labial,Belleza,123,2,1045,Cusco,Tienda,246,August,Friday,2026-08
+606,2026-08-29,Labial,Cuidado Personal,83,2,1617,Arequipa,Tienda,166,August,Saturday,2026-08
+607,2026-08-30,Shampoo,Cuidado Personal,125,4,1927,Cusco,Online,500,August,Sunday,2026-08
+608,2026-08-31,Perfume,Belleza,117,2,1799,Arequipa,Online,234,August,Monday,2026-08
+609,2026-09-01,Crema Facial,Belleza,29,4,1261,Trujillo,Tienda,116,September,Tuesday,2026-09
+610,2026-09-02,Perfume,Cuidado Personal,147,1,1175,Trujillo,Tienda,147,September,Wednesday,2026-09
+611,2026-09-03,Perfume,Belleza,65,4,1165,Lima,Tienda,260,September,Thursday,2026-09
+612,2026-09-04,Perfume,Belleza,85,3,1656,Arequipa,Tienda,255,September,Friday,2026-09
+613,2026-09-05,Loción,Belleza,131,2,1841,Cusco,Tienda,262,September,Saturday,2026-09
+614,2026-09-06,Labial,Belleza,32,2,1369,Trujillo,Tienda,64,September,Sunday,2026-09
+615,2026-09-07,Perfume,Belleza,105,3,1794,Cusco,Catálogo,315,September,Monday,2026-09
+616,2026-09-08,Labial,Cuidado Personal,109,4,1053,Lima,Tienda,436,September,Tuesday,2026-09
+617,2026-09-09,Shampoo,Cuidado Personal,77,1,1689,Arequipa,Catálogo,77,September,Wednesday,2026-09
+618,2026-09-10,Crema Facial,Belleza,73,3,1418,Arequipa,Catálogo,219,September,Thursday,2026-09
+619,2026-09-11,Shampoo,Belleza,31,3,1755,Trujillo,Tienda,93,September,Friday,2026-09
+620,2026-09-12,Shampoo,Belleza,33,4,1506,Arequipa,Tienda,132,September,Saturday,2026-09
+621,2026-09-13,Loción,Cuidado Personal,140,2,1340,Trujillo,Catálogo,280,September,Sunday,2026-09
+622,2026-09-14,Crema Facial,Belleza,140,4,1126,Lima,Catálogo,560,September,Monday,2026-09
+623,2026-09-15,Shampoo,Cuidado Personal,39,3,1408,Arequipa,Tienda,117,September,Tuesday,2026-09
+624,2026-09-16,Shampoo,Cuidado Personal,94,3,1923,Trujillo,Tienda,282,September,Wednesday,2026-09
+625,2026-09-17,Crema Facial,Cuidado Personal,89,2,1366,Cusco,Catálogo,178,September,Thursday,2026-09
+626,2026-09-18,Crema Facial,Belleza,75,2,1270,Trujillo,Catálogo,150,September,Friday,2026-09
+627,2026-09-19,Shampoo,Cuidado Personal,120,2,1643,Arequipa,Catálogo,240,September,Saturday,2026-09
+628,2026-09-20,Crema Facial,Belleza,130,4,1604,Lima,Online,520,September,Sunday,2026-09
+629,2026-09-21,Shampoo,Cuidado Personal,144,2,1378,Arequipa,Catálogo,288,September,Monday,2026-09
+630,2026-09-22,Shampoo,Belleza,39,3,1072,Arequipa,Online,117,September,Tuesday,2026-09
+631,2026-09-23,Loción,Cuidado Personal,43,3,1922,Trujillo,Tienda,129,September,Wednesday,2026-09
+632,2026-09-24,Perfume,Belleza,56,1,1921,Cusco,Tienda,56,September,Thursday,2026-09
+633,2026-09-25,Shampoo,Cuidado Personal,73,4,1914,Arequipa,Catálogo,292,September,Friday,2026-09
+634,2026-09-26,Labial,Belleza,122,1,1247,Cusco,Tienda,122,September,Saturday,2026-09
+635,2026-09-27,Perfume,Belleza,57,3,1859,Trujillo,Tienda,171,September,Sunday,2026-09
+636,2026-09-28,Perfume,Belleza,23,1,1784,Cusco,Tienda,23,September,Monday,2026-09
+637,2026-09-29,Perfume,Belleza,76,3,1042,Trujillo,Tienda,228,September,Tuesday,2026-09
+638,2026-09-30,Loción,Cuidado Personal,39,1,1376,Lima,Online,39,September,Wednesday,2026-09
+639,2026-10-01,Shampoo,Cuidado Personal,36,2,1040,Cusco,Online,72,October,Thursday,2026-10
+640,2026-10-02,Loción,Belleza,138,1,1169,Cusco,Catálogo,138,October,Friday,2026-10
+641,2026-10-03,Shampoo,Cuidado Personal,90,2,1945,Lima,Catálogo,180,October,Saturday,2026-10
+642,2026-10-04,Loción,Belleza,23,2,1211,Cusco,Catálogo,46,October,Sunday,2026-10
+643,2026-10-05,Loción,Belleza,33,4,1492,Lima,Tienda,132,October,Monday,2026-10
+644,2026-10-06,Labial,Cuidado Personal,22,2,1679,Arequipa,Tienda,44,October,Tuesday,2026-10
+645,2026-10-07,Loción,Belleza,99,2,1038,Trujillo,Online,198,October,Wednesday,2026-10
+646,2026-10-08,Crema Facial,Belleza,74,1,1368,Lima,Online,74,October,Thursday,2026-10
+647,2026-10-09,Labial,Cuidado Personal,139,3,1756,Cusco,Catálogo,417,October,Friday,2026-10
+648,2026-10-10,Loción,Belleza,43,4,1150,Lima,Online,172,October,Saturday,2026-10
+649,2026-10-11,Perfume,Belleza,101,2,1110,Cusco,Online,202,October,Sunday,2026-10
+650,2026-10-12,Crema Facial,Belleza,79,4,1479,Arequipa,Online,316,October,Monday,2026-10
+651,2026-10-13,Crema Facial,Belleza,68,1,1435,Lima,Online,68,October,Tuesday,2026-10
+652,2026-10-14,Crema Facial,Cuidado Personal,82,2,1046,Arequipa,Online,164,October,Wednesday,2026-10
+653,2026-10-15,Labial,Cuidado Personal,129,1,1574,Trujillo,Catálogo,129,October,Thursday,2026-10
+654,2026-10-16,Loción,Cuidado Personal,128,4,1736,Cusco,Catálogo,512,October,Friday,2026-10
+655,2026-10-17,Loción,Belleza,95,1,1365,Cusco,Online,95,October,Saturday,2026-10
+656,2026-10-18,Perfume,Belleza,49,4,1068,Arequipa,Catálogo,196,October,Sunday,2026-10
+657,2026-10-19,Perfume,Cuidado Personal,77,1,1298,Trujillo,Tienda,77,October,Monday,2026-10
+658,2026-10-20,Crema Facial,Belleza,136,4,1943,Lima,Online,544,October,Tuesday,2026-10
+659,2026-10-21,Perfume,Belleza,119,3,1801,Lima,Tienda,357,October,Wednesday,2026-10
+660,2026-10-22,Labial,Belleza,38,1,1295,Cusco,Catálogo,38,October,Thursday,2026-10
+661,2026-10-23,Loción,Belleza,113,1,1202,Arequipa,Catálogo,113,October,Friday,2026-10
+662,2026-10-24,Crema Facial,Cuidado Personal,132,3,1060,Arequipa,Tienda,396,October,Saturday,2026-10
+663,2026-10-25,Perfume,Cuidado Personal,82,3,1945,Lima,Catálogo,246,October,Sunday,2026-10
+664,2026-10-26,Labial,Cuidado Personal,135,1,1962,Trujillo,Online,135,October,Monday,2026-10
+665,2026-10-27,Labial,Belleza,132,3,1829,Trujillo,Tienda,396,October,Tuesday,2026-10
+666,2026-10-28,Perfume,Cuidado Personal,66,2,1313,Lima,Online,132,October,Wednesday,2026-10
+667,2026-10-29,Loción,Cuidado Personal,76,4,1160,Lima,Tienda,304,October,Thursday,2026-10
+668,2026-10-30,Perfume,Belleza,137,4,1330,Arequipa,Catálogo,548,October,Friday,2026-10
+669,2026-10-31,Crema Facial,Belleza,64,4,1527,Trujillo,Tienda,256,October,Saturday,2026-10
+670,2026-11-01,Perfume,Cuidado Personal,23,2,1337,Lima,Tienda,46,November,Sunday,2026-11
+671,2026-11-02,Labial,Cuidado Personal,66,3,1605,Lima,Online,198,November,Monday,2026-11
+672,2026-11-03,Perfume,Cuidado Personal,66,3,1303,Cusco,Catálogo,198,November,Tuesday,2026-11
+673,2026-11-04,Loción,Cuidado Personal,97,1,1502,Lima,Online,97,November,Wednesday,2026-11
+674,2026-11-05,Shampoo,Belleza,143,3,1649,Lima,Catálogo,429,November,Thursday,2026-11
+675,2026-11-06,Perfume,Cuidado Personal,94,1,1337,Trujillo,Online,94,November,Friday,2026-11
+676,2026-11-07,Loción,Cuidado Personal,122,2,1549,Arequipa,Tienda,244,November,Saturday,2026-11
+677,2026-11-08,Loción,Belleza,109,4,1638,Trujillo,Online,436,November,Sunday,2026-11
+678,2026-11-09,Labial,Cuidado Personal,88,4,1274,Arequipa,Catálogo,352,November,Monday,2026-11
+679,2026-11-10,Loción,Belleza,80,4,1163,Cusco,Catálogo,320,November,Tuesday,2026-11
+680,2026-11-11,Loción,Belleza,69,3,1442,Lima,Tienda,207,November,Wednesday,2026-11
+681,2026-11-12,Loción,Belleza,22,1,1318,Cusco,Catálogo,22,November,Thursday,2026-11
+682,2026-11-13,Loción,Cuidado Personal,126,1,1588,Arequipa,Online,126,November,Friday,2026-11
+683,2026-11-14,Crema Facial,Cuidado Personal,132,2,1503,Trujillo,Tienda,264,November,Saturday,2026-11
+684,2026-11-15,Crema Facial,Belleza,113,3,1685,Trujillo,Catálogo,339,November,Sunday,2026-11
+685,2026-11-16,Labial,Cuidado Personal,137,2,1386,Cusco,Catálogo,274,November,Monday,2026-11
+686,2026-11-17,Perfume,Cuidado Personal,100,1,1969,Arequipa,Online,100,November,Tuesday,2026-11
+687,2026-11-18,Loción,Belleza,128,1,1869,Cusco,Online,128,November,Wednesday,2026-11
+688,2026-11-19,Perfume,Belleza,70,4,1832,Cusco,Tienda,280,November,Thursday,2026-11
+689,2026-11-20,Perfume,Cuidado Personal,54,3,1887,Lima,Catálogo,162,November,Friday,2026-11
+690,2026-11-21,Labial,Belleza,65,1,1602,Cusco,Online,65,November,Saturday,2026-11
+691,2026-11-22,Loción,Cuidado Personal,88,4,1749,Lima,Tienda,352,November,Sunday,2026-11
+692,2026-11-23,Loción,Cuidado Personal,112,3,1775,Lima,Catálogo,336,November,Monday,2026-11
+693,2026-11-24,Shampoo,Cuidado Personal,83,2,1690,Trujillo,Catálogo,166,November,Tuesday,2026-11
+694,2026-11-25,Perfume,Cuidado Personal,68,3,1493,Lima,Tienda,204,November,Wednesday,2026-11
+695,2026-11-26,Perfume,Belleza,93,3,1489,Lima,Tienda,279,November,Thursday,2026-11
+696,2026-11-27,Crema Facial,Belleza,24,1,1720,Trujillo,Online,24,November,Friday,2026-11
+697,2026-11-28,Shampoo,Belleza,119,1,1072,Cusco,Catálogo,119,November,Saturday,2026-11
+698,2026-11-29,Crema Facial,Belleza,89,3,1508,Arequipa,Catálogo,267,November,Sunday,2026-11
+699,2026-11-30,Crema Facial,Cuidado Personal,109,1,1389,Arequipa,Catálogo,109,November,Monday,2026-11
+700,2026-12-01,Crema Facial,Cuidado Personal,23,1,1618,Arequipa,Tienda,23,December,Tuesday,2026-12
+701,2026-12-02,Labial,Belleza,145,1,1856,Cusco,Online,145,December,Wednesday,2026-12
+702,2026-12-03,Labial,Cuidado Personal,58,4,1294,Lima,Catálogo,232,December,Thursday,2026-12
+703,2026-12-04,Crema Facial,Cuidado Personal,148,4,1368,Arequipa,Tienda,592,December,Friday,2026-12
+704,2026-12-05,Shampoo,Cuidado Personal,43,3,1955,Cusco,Catálogo,129,December,Saturday,2026-12
+705,2026-12-06,Perfume,Belleza,76,1,1795,Lima,Online,76,December,Sunday,2026-12
+706,2026-12-07,Shampoo,Belleza,119,4,1864,Trujillo,Catálogo,476,December,Monday,2026-12
+707,2026-12-08,Loción,Belleza,89,3,1693,Arequipa,Online,267,December,Tuesday,2026-12
+708,2026-12-09,Labial,Cuidado Personal,60,1,1548,Lima,Online,60,December,Wednesday,2026-12
+709,2026-12-10,Perfume,Belleza,79,2,1648,Arequipa,Catálogo,158,December,Thursday,2026-12
+710,2026-12-11,Perfume,Belleza,127,1,1849,Arequipa,Catálogo,127,December,Friday,2026-12
+711,2026-12-12,Loción,Belleza,76,1,1567,Arequipa,Online,76,December,Saturday,2026-12
+712,2026-12-13,Loción,Belleza,50,4,1186,Lima,Tienda,200,December,Sunday,2026-12
+713,2026-12-14,Crema Facial,Belleza,103,3,1852,Cusco,Online,309,December,Monday,2026-12
+714,2026-12-15,Labial,Belleza,55,3,1769,Lima,Catálogo,165,December,Tuesday,2026-12
+715,2026-12-16,Labial,Cuidado Personal,127,4,1444,Arequipa,Catálogo,508,December,Wednesday,2026-12
+716,2026-12-17,Shampoo,Cuidado Personal,125,1,1569,Lima,Tienda,125,December,Thursday,2026-12
+717,2026-12-18,Crema Facial,Belleza,105,2,1362,Trujillo,Online,210,December,Friday,2026-12
+718,2026-12-19,Crema Facial,Belleza,33,1,1122,Cusco,Online,33,December,Saturday,2026-12
+719,2026-12-20,Crema Facial,Cuidado Personal,139,1,1187,Lima,Online,139,December,Sunday,2026-12
+720,2026-12-21,Crema Facial,Cuidado Personal,99,2,1741,Trujillo,Catálogo,198,December,Monday,2026-12
+721,2026-12-22,Labial,Belleza,125,4,1679,Cusco,Online,500,December,Tuesday,2026-12
+722,2026-12-23,Labial,Belleza,89,3,1419,Trujillo,Tienda,267,December,Wednesday,2026-12
+723,2026-12-24,Crema Facial,Belleza,63,4,1625,Cusco,Catálogo,252,December,Thursday,2026-12
+724,2026-12-25,Shampoo,Belleza,92,4,1251,Lima,Catálogo,368,December,Friday,2026-12
+725,2026-12-26,Perfume,Cuidado Personal,64,1,1618,Trujillo,Online,64,December,Saturday,2026-12
+726,2026-12-27,Perfume,Belleza,126,3,1548,Arequipa,Tienda,378,December,Sunday,2026-12
+727,2026-12-28,Shampoo,Belleza,103,3,1334,Trujillo,Catálogo,309,December,Monday,2026-12
+728,2026-12-29,Crema Facial,Belleza,101,4,1091,Cusco,Catálogo,404,December,Tuesday,2026-12
+729,2026-12-30,Labial,Belleza,126,2,1529,Lima,Online,252,December,Wednesday,2026-12
+730,2026-12-31,Perfume,Cuidado Personal,40,4,1865,Cusco,Online,160,December,Thursday,2026-12
+731,2027-01-01,Loción,Cuidado Personal,26,2,1062,Trujillo,Tienda,52,January,Friday,2027-01
+732,2027-01-02,Loción,Cuidado Personal,89,3,1661,Trujillo,Online,267,January,Saturday,2027-01
+733,2027-01-03,Shampoo,Belleza,146,4,1511,Arequipa,Tienda,584,January,Sunday,2027-01
+734,2027-01-04,Crema Facial,Belleza,139,1,1138,Lima,Catálogo,139,January,Monday,2027-01
+735,2027-01-05,Perfume,Cuidado Personal,147,4,1697,Lima,Tienda,588,January,Tuesday,2027-01
+736,2027-01-06,Crema Facial,Belleza,76,3,1184,Trujillo,Tienda,228,January,Wednesday,2027-01
+737,2027-01-07,Perfume,Belleza,77,1,1204,Lima,Tienda,77,January,Thursday,2027-01
+738,2027-01-08,Shampoo,Cuidado Personal,40,1,1771,Arequipa,Catálogo,40,January,Friday,2027-01
+739,2027-01-09,Shampoo,Cuidado Personal,101,2,1213,Cusco,Online,202,January,Saturday,2027-01
+740,2027-01-10,Loción,Cuidado Personal,88,1,1255,Lima,Catálogo,88,January,Sunday,2027-01
+741,2027-01-11,Crema Facial,Cuidado Personal,106,1,1134,Trujillo,Online,106,January,Monday,2027-01
+742,2027-01-12,Loción,Belleza,68,4,1572,Cusco,Tienda,272,January,Tuesday,2027-01
+743,2027-01-13,Crema Facial,Belleza,134,3,1874,Cusco,Tienda,402,January,Wednesday,2027-01
+744,2027-01-14,Loción,Cuidado Personal,108,2,1821,Arequipa,Tienda,216,January,Thursday,2027-01
+745,2027-01-15,Labial,Belleza,104,4,1087,Trujillo,Tienda,416,January,Friday,2027-01
+746,2027-01-16,Labial,Cuidado Personal,147,1,1835,Lima,Tienda,147,January,Saturday,2027-01
+747,2027-01-17,Labial,Cuidado Personal,136,1,1987,Trujillo,Online,136,January,Sunday,2027-01
+748,2027-01-18,Labial,Belleza,146,2,1206,Cusco,Online,292,January,Monday,2027-01
+749,2027-01-19,Perfume,Cuidado Personal,90,3,1128,Trujillo,Tienda,270,January,Tuesday,2027-01
+750,2027-01-20,Labial,Belleza,105,2,1822,Lima,Catálogo,210,January,Wednesday,2027-01
+751,2027-01-21,Shampoo,Belleza,52,4,1002,Lima,Catálogo,208,January,Thursday,2027-01
+752,2027-01-22,Shampoo,Belleza,100,2,1973,Arequipa,Tienda,200,January,Friday,2027-01
+753,2027-01-23,Perfume,Belleza,80,1,1933,Lima,Online,80,January,Saturday,2027-01
+754,2027-01-24,Labial,Cuidado Personal,80,4,1753,Lima,Catálogo,320,January,Sunday,2027-01
+755,2027-01-25,Labial,Belleza,117,1,1120,Trujillo,Catálogo,117,January,Monday,2027-01
+756,2027-01-26,Labial,Cuidado Personal,47,3,1384,Trujillo,Catálogo,141,January,Tuesday,2027-01
+757,2027-01-27,Loción,Cuidado Personal,62,1,1613,Cusco,Tienda,62,January,Wednesday,2027-01
+758,2027-01-28,Crema Facial,Cuidado Personal,105,1,1037,Arequipa,Catálogo,105,January,Thursday,2027-01
+759,2027-01-29,Loción,Cuidado Personal,36,2,1340,Trujillo,Catálogo,72,January,Friday,2027-01
+760,2027-01-30,Crema Facial,Belleza,117,1,1924,Lima,Catálogo,117,January,Saturday,2027-01
+761,2027-01-31,Labial,Belleza,117,4,1644,Cusco,Catálogo,468,January,Sunday,2027-01
+762,2027-02-01,Labial,Cuidado Personal,84,4,1713,Trujillo,Online,336,February,Monday,2027-02
+763,2027-02-02,Loción,Cuidado Personal,93,3,1859,Arequipa,Tienda,279,February,Tuesday,2027-02
+764,2027-02-03,Loción,Belleza,104,4,1020,Arequipa,Tienda,416,February,Wednesday,2027-02
+765,2027-02-04,Crema Facial,Cuidado Personal,24,2,1241,Cusco,Online,48,February,Thursday,2027-02
+766,2027-02-05,Shampoo,Belleza,21,3,1454,Cusco,Online,63,February,Friday,2027-02
+767,2027-02-06,Crema Facial,Cuidado Personal,41,4,1962,Cusco,Tienda,164,February,Saturday,2027-02
+768,2027-02-07,Loción,Belleza,131,2,1620,Cusco,Catálogo,262,February,Sunday,2027-02
+769,2027-02-08,Loción,Cuidado Personal,76,4,1302,Cusco,Catálogo,304,February,Monday,2027-02
+770,2027-02-09,Perfume,Cuidado Personal,85,4,1595,Lima,Tienda,340,February,Tuesday,2027-02
+771,2027-02-10,Loción,Belleza,93,1,1594,Lima,Catálogo,93,February,Wednesday,2027-02
+772,2027-02-11,Perfume,Cuidado Personal,117,4,1802,Trujillo,Online,468,February,Thursday,2027-02
+773,2027-02-12,Shampoo,Cuidado Personal,131,4,1963,Arequipa,Catálogo,524,February,Friday,2027-02
+774,2027-02-13,Crema Facial,Belleza,144,2,1068,Lima,Catálogo,288,February,Saturday,2027-02
+775,2027-02-14,Crema Facial,Cuidado Personal,105,2,1128,Lima,Catálogo,210,February,Sunday,2027-02
+776,2027-02-15,Perfume,Belleza,95,1,1195,Lima,Tienda,95,February,Monday,2027-02
+777,2027-02-16,Crema Facial,Belleza,107,4,1139,Trujillo,Online,428,February,Tuesday,2027-02
+778,2027-02-17,Loción,Cuidado Personal,57,1,1443,Cusco,Catálogo,57,February,Wednesday,2027-02
+779,2027-02-18,Labial,Cuidado Personal,78,4,1282,Trujillo,Tienda,312,February,Thursday,2027-02
+780,2027-02-19,Perfume,Cuidado Personal,118,3,1311,Arequipa,Catálogo,354,February,Friday,2027-02
+781,2027-02-20,Crema Facial,Cuidado Personal,82,3,1745,Arequipa,Online,246,February,Saturday,2027-02
+782,2027-02-21,Perfume,Cuidado Personal,68,1,1534,Arequipa,Catálogo,68,February,Sunday,2027-02
+783,2027-02-22,Perfume,Cuidado Personal,51,1,1664,Arequipa,Online,51,February,Monday,2027-02
+784,2027-02-23,Labial,Cuidado Personal,40,1,1276,Lima,Catálogo,40,February,Tuesday,2027-02
+785,2027-02-24,Loción,Belleza,39,2,1060,Lima,Online,78,February,Wednesday,2027-02
+786,2027-02-25,Perfume,Cuidado Personal,146,2,1318,Trujillo,Catálogo,292,February,Thursday,2027-02
+787,2027-02-26,Crema Facial,Belleza,87,2,1889,Cusco,Online,174,February,Friday,2027-02
+788,2027-02-27,Shampoo,Cuidado Personal,129,1,1051,Arequipa,Catálogo,129,February,Saturday,2027-02
+789,2027-02-28,Perfume,Cuidado Personal,135,4,1855,Trujillo,Catálogo,540,February,Sunday,2027-02
+790,2027-03-01,Perfume,Belleza,139,3,1152,Lima,Tienda,417,March,Monday,2027-03
+791,2027-03-02,Labial,Cuidado Personal,98,1,1748,Lima,Tienda,98,March,Tuesday,2027-03
+792,2027-03-03,Loción,Cuidado Personal,135,2,1310,Cusco,Online,270,March,Wednesday,2027-03
+793,2027-03-04,Shampoo,Belleza,111,2,1813,Cusco,Catálogo,222,March,Thursday,2027-03
+794,2027-03-05,Crema Facial,Cuidado Personal,33,1,1543,Cusco,Online,33,March,Friday,2027-03
+795,2027-03-06,Shampoo,Cuidado Personal,144,1,1566,Trujillo,Tienda,144,March,Saturday,2027-03
+796,2027-03-07,Crema Facial,Cuidado Personal,77,2,1863,Lima,Online,154,March,Sunday,2027-03
+797,2027-03-08,Loción,Belleza,47,4,1388,Lima,Online,188,March,Monday,2027-03
+798,2027-03-09,Crema Facial,Cuidado Personal,45,2,1547,Cusco,Tienda,90,March,Tuesday,2027-03
+799,2027-03-10,Labial,Cuidado Personal,132,2,1621,Arequipa,Catálogo,264,March,Wednesday,2027-03
+800,2027-03-11,Labial,Cuidado Personal,85,1,1176,Cusco,Online,85,March,Thursday,2027-03
+801,2027-03-12,Labial,Cuidado Personal,63,4,1361,Trujillo,Tienda,252,March,Friday,2027-03
+802,2027-03-13,Labial,Belleza,116,2,1313,Cusco,Catálogo,232,March,Saturday,2027-03
+803,2027-03-14,Shampoo,Belleza,61,2,1806,Cusco,Tienda,122,March,Sunday,2027-03
+804,2027-03-15,Loción,Cuidado Personal,25,3,1847,Trujillo,Online,75,March,Monday,2027-03
+805,2027-03-16,Crema Facial,Cuidado Personal,42,1,1096,Cusco,Catálogo,42,March,Tuesday,2027-03
+806,2027-03-17,Crema Facial,Belleza,108,3,1880,Lima,Catálogo,324,March,Wednesday,2027-03
+807,2027-03-18,Labial,Belleza,142,3,1212,Arequipa,Tienda,426,March,Thursday,2027-03
+808,2027-03-19,Labial,Cuidado Personal,70,2,1828,Cusco,Tienda,140,March,Friday,2027-03
+809,2027-03-20,Perfume,Belleza,30,1,1136,Trujillo,Tienda,30,March,Saturday,2027-03
+810,2027-03-21,Loción,Cuidado Personal,31,4,1005,Arequipa,Catálogo,124,March,Sunday,2027-03
+811,2027-03-22,Shampoo,Belleza,93,2,1108,Trujillo,Catálogo,186,March,Monday,2027-03
+812,2027-03-23,Crema Facial,Belleza,27,4,1546,Arequipa,Online,108,March,Tuesday,2027-03
+813,2027-03-24,Perfume,Belleza,60,4,1038,Arequipa,Catálogo,240,March,Wednesday,2027-03
+814,2027-03-25,Perfume,Belleza,104,1,1661,Cusco,Online,104,March,Thursday,2027-03
+815,2027-03-26,Crema Facial,Cuidado Personal,91,3,1424,Lima,Tienda,273,March,Friday,2027-03
+816,2027-03-27,Shampoo,Belleza,74,1,1629,Cusco,Tienda,74,March,Saturday,2027-03
+817,2027-03-28,Perfume,Belleza,66,4,1260,Trujillo,Catálogo,264,March,Sunday,2027-03
+818,2027-03-29,Perfume,Cuidado Personal,123,2,1425,Trujillo,Tienda,246,March,Monday,2027-03
+819,2027-03-30,Loción,Belleza,61,4,1086,Arequipa,Tienda,244,March,Tuesday,2027-03
+820,2027-03-31,Shampoo,Belleza,79,2,1464,Arequipa,Catálogo,158,March,Wednesday,2027-03
+821,2027-04-01,Perfume,Cuidado Personal,31,2,1075,Lima,Online,62,April,Thursday,2027-04
+822,2027-04-02,Shampoo,Belleza,149,1,1470,Cusco,Catálogo,149,April,Friday,2027-04
+823,2027-04-03,Crema Facial,Cuidado Personal,26,4,1975,Trujillo,Online,104,April,Saturday,2027-04
+824,2027-04-04,Labial,Cuidado Personal,99,3,1962,Arequipa,Catálogo,297,April,Sunday,2027-04
+825,2027-04-05,Perfume,Cuidado Personal,128,4,1413,Lima,Catálogo,512,April,Monday,2027-04
+826,2027-04-06,Loción,Cuidado Personal,22,4,1824,Trujillo,Tienda,88,April,Tuesday,2027-04
+827,2027-04-07,Crema Facial,Belleza,46,3,1894,Arequipa,Catálogo,138,April,Wednesday,2027-04
+828,2027-04-08,Shampoo,Cuidado Personal,133,1,1725,Trujillo,Catálogo,133,April,Thursday,2027-04
+829,2027-04-09,Crema Facial,Belleza,126,4,1456,Lima,Online,504,April,Friday,2027-04
+830,2027-04-10,Perfume,Belleza,59,4,1284,Lima,Tienda,236,April,Saturday,2027-04
+831,2027-04-11,Shampoo,Belleza,148,2,1238,Trujillo,Online,296,April,Sunday,2027-04
+832,2027-04-12,Labial,Belleza,27,4,1676,Cusco,Online,108,April,Monday,2027-04
+833,2027-04-13,Crema Facial,Belleza,120,3,1598,Trujillo,Tienda,360,April,Tuesday,2027-04
+834,2027-04-14,Perfume,Belleza,143,2,1652,Arequipa,Tienda,286,April,Wednesday,2027-04
+835,2027-04-15,Loción,Belleza,126,1,1671,Cusco,Tienda,126,April,Thursday,2027-04
+836,2027-04-16,Shampoo,Belleza,120,2,1557,Arequipa,Catálogo,240,April,Friday,2027-04
+837,2027-04-17,Crema Facial,Belleza,23,3,1371,Trujillo,Tienda,69,April,Saturday,2027-04
+838,2027-04-18,Crema Facial,Belleza,129,3,1494,Cusco,Tienda,387,April,Sunday,2027-04
+839,2027-04-19,Labial,Cuidado Personal,38,2,1623,Arequipa,Tienda,76,April,Monday,2027-04
+840,2027-04-20,Labial,Cuidado Personal,51,1,1918,Trujillo,Online,51,April,Tuesday,2027-04
+841,2027-04-21,Loción,Cuidado Personal,31,2,1044,Trujillo,Online,62,April,Wednesday,2027-04
+842,2027-04-22,Loción,Belleza,65,1,1400,Cusco,Catálogo,65,April,Thursday,2027-04
+843,2027-04-23,Perfume,Cuidado Personal,138,2,1246,Trujillo,Online,276,April,Friday,2027-04
+844,2027-04-24,Perfume,Cuidado Personal,35,3,1615,Lima,Catálogo,105,April,Saturday,2027-04
+845,2027-04-25,Loción,Cuidado Personal,148,4,1596,Arequipa,Online,592,April,Sunday,2027-04
+846,2027-04-26,Loción,Belleza,82,4,1449,Arequipa,Tienda,328,April,Monday,2027-04
+847,2027-04-27,Shampoo,Belleza,128,1,1484,Trujillo,Online,128,April,Tuesday,2027-04
+848,2027-04-28,Labial,Belleza,138,1,1645,Trujillo,Catálogo,138,April,Wednesday,2027-04
+849,2027-04-29,Perfume,Belleza,40,1,1619,Lima,Online,40,April,Thursday,2027-04
+850,2027-04-30,Labial,Cuidado Personal,32,3,1017,Cusco,Tienda,96,April,Friday,2027-04
+851,2027-05-01,Labial,Cuidado Personal,23,2,1605,Trujillo,Catálogo,46,May,Saturday,2027-05
+852,2027-05-02,Loción,Cuidado Personal,121,3,1661,Trujillo,Tienda,363,May,Sunday,2027-05
+853,2027-05-03,Shampoo,Cuidado Personal,78,4,1757,Trujillo,Tienda,312,May,Monday,2027-05
+854,2027-05-04,Crema Facial,Belleza,147,1,1288,Trujillo,Catálogo,147,May,Tuesday,2027-05
+855,2027-05-05,Shampoo,Belleza,46,2,1413,Arequipa,Tienda,92,May,Wednesday,2027-05
+856,2027-05-06,Shampoo,Belleza,88,4,1720,Trujillo,Tienda,352,May,Thursday,2027-05
+857,2027-05-07,Labial,Cuidado Personal,44,4,1637,Arequipa,Online,176,May,Friday,2027-05
+858,2027-05-08,Shampoo,Belleza,116,4,1234,Trujillo,Tienda,464,May,Saturday,2027-05
+859,2027-05-09,Perfume,Belleza,44,3,1415,Cusco,Tienda,132,May,Sunday,2027-05
+860,2027-05-10,Labial,Cuidado Personal,145,1,1937,Lima,Tienda,145,May,Monday,2027-05
+861,2027-05-11,Perfume,Cuidado Personal,28,4,1498,Cusco,Tienda,112,May,Tuesday,2027-05
+862,2027-05-12,Crema Facial,Belleza,135,1,1973,Trujillo,Catálogo,135,May,Wednesday,2027-05
+863,2027-05-13,Labial,Belleza,79,3,1633,Trujillo,Online,237,May,Thursday,2027-05
+864,2027-05-14,Crema Facial,Belleza,140,4,1649,Trujillo,Tienda,560,May,Friday,2027-05
+865,2027-05-15,Labial,Belleza,127,3,1114,Cusco,Tienda,381,May,Saturday,2027-05
+866,2027-05-16,Loción,Belleza,127,3,1931,Trujillo,Catálogo,381,May,Sunday,2027-05
+867,2027-05-17,Shampoo,Belleza,95,1,1673,Cusco,Tienda,95,May,Monday,2027-05
+868,2027-05-18,Loción,Cuidado Personal,49,4,1712,Arequipa,Catálogo,196,May,Tuesday,2027-05
+869,2027-05-19,Crema Facial,Cuidado Personal,40,3,1233,Lima,Online,120,May,Wednesday,2027-05
+870,2027-05-20,Shampoo,Cuidado Personal,53,4,1539,Lima,Online,212,May,Thursday,2027-05
+871,2027-05-21,Labial,Belleza,60,1,1010,Cusco,Tienda,60,May,Friday,2027-05
+872,2027-05-22,Shampoo,Cuidado Personal,70,3,1205,Arequipa,Tienda,210,May,Saturday,2027-05
+873,2027-05-23,Perfume,Belleza,101,1,1678,Cusco,Tienda,101,May,Sunday,2027-05
+874,2027-05-24,Shampoo,Belleza,77,4,1246,Arequipa,Catálogo,308,May,Monday,2027-05
+875,2027-05-25,Perfume,Cuidado Personal,94,4,1558,Trujillo,Tienda,376,May,Tuesday,2027-05
+876,2027-05-26,Shampoo,Belleza,42,1,1757,Arequipa,Tienda,42,May,Wednesday,2027-05
+877,2027-05-27,Perfume,Belleza,147,2,1126,Arequipa,Online,294,May,Thursday,2027-05
+878,2027-05-28,Crema Facial,Cuidado Personal,36,3,1146,Arequipa,Tienda,108,May,Friday,2027-05
+879,2027-05-29,Loción,Cuidado Personal,88,4,1117,Lima,Online,352,May,Saturday,2027-05
+880,2027-05-30,Labial,Cuidado Personal,127,4,1910,Arequipa,Tienda,508,May,Sunday,2027-05
+881,2027-05-31,Shampoo,Belleza,113,3,1381,Trujillo,Online,339,May,Monday,2027-05
+882,2027-06-01,Loción,Cuidado Personal,34,1,1411,Trujillo,Tienda,34,June,Tuesday,2027-06
+883,2027-06-02,Labial,Cuidado Personal,110,1,1663,Trujillo,Online,110,June,Wednesday,2027-06
+884,2027-06-03,Labial,Belleza,52,1,1583,Arequipa,Catálogo,52,June,Thursday,2027-06
+885,2027-06-04,Perfume,Cuidado Personal,144,2,1362,Cusco,Online,288,June,Friday,2027-06
+886,2027-06-05,Crema Facial,Cuidado Personal,35,2,1508,Cusco,Online,70,June,Saturday,2027-06
+887,2027-06-06,Crema Facial,Cuidado Personal,85,4,1136,Trujillo,Online,340,June,Sunday,2027-06
+888,2027-06-07,Loción,Belleza,66,1,1174,Lima,Tienda,66,June,Monday,2027-06
+889,2027-06-08,Crema Facial,Belleza,143,3,1288,Cusco,Tienda,429,June,Tuesday,2027-06
+890,2027-06-09,Shampoo,Belleza,20,4,1957,Arequipa,Tienda,80,June,Wednesday,2027-06
+891,2027-06-10,Crema Facial,Belleza,106,3,1480,Cusco,Catálogo,318,June,Thursday,2027-06
+892,2027-06-11,Loción,Cuidado Personal,147,4,1018,Trujillo,Catálogo,588,June,Friday,2027-06
+893,2027-06-12,Crema Facial,Belleza,86,2,1194,Lima,Online,172,June,Saturday,2027-06
+894,2027-06-13,Shampoo,Belleza,23,4,1329,Cusco,Catálogo,92,June,Sunday,2027-06
+895,2027-06-14,Perfume,Cuidado Personal,66,2,1935,Cusco,Online,132,June,Monday,2027-06
+896,2027-06-15,Loción,Cuidado Personal,57,4,1174,Trujillo,Online,228,June,Tuesday,2027-06
+897,2027-06-16,Perfume,Cuidado Personal,40,1,1448,Lima,Online,40,June,Wednesday,2027-06
+898,2027-06-17,Perfume,Belleza,76,3,1924,Lima,Catálogo,228,June,Thursday,2027-06
+899,2027-06-18,Perfume,Belleza,136,1,1945,Trujillo,Tienda,136,June,Friday,2027-06
+900,2027-06-19,Labial,Belleza,65,4,1353,Arequipa,Catálogo,260,June,Saturday,2027-06
+901,2027-06-20,Labial,Cuidado Personal,58,4,1498,Cusco,Online,232,June,Sunday,2027-06
+902,2027-06-21,Perfume,Cuidado Personal,118,4,1140,Arequipa,Online,472,June,Monday,2027-06
+903,2027-06-22,Loción,Belleza,96,2,1757,Cusco,Catálogo,192,June,Tuesday,2027-06
+904,2027-06-23,Shampoo,Cuidado Personal,134,3,1896,Cusco,Online,402,June,Wednesday,2027-06
+905,2027-06-24,Shampoo,Cuidado Personal,110,3,1929,Arequipa,Online,330,June,Thursday,2027-06
+906,2027-06-25,Crema Facial,Cuidado Personal,117,4,1092,Trujillo,Catálogo,468,June,Friday,2027-06
+907,2027-06-26,Loción,Belleza,139,4,1943,Trujillo,Catálogo,556,June,Saturday,2027-06
+908,2027-06-27,Labial,Cuidado Personal,65,2,1238,Cusco,Catálogo,130,June,Sunday,2027-06
+909,2027-06-28,Perfume,Cuidado Personal,57,1,1204,Trujillo,Online,57,June,Monday,2027-06
+910,2027-06-29,Crema Facial,Belleza,119,1,1559,Cusco,Online,119,June,Tuesday,2027-06
+911,2027-06-30,Shampoo,Belleza,91,3,1432,Trujillo,Tienda,273,June,Wednesday,2027-06
+912,2027-07-01,Labial,Cuidado Personal,54,2,1244,Cusco,Tienda,108,July,Thursday,2027-07
+913,2027-07-02,Labial,Cuidado Personal,49,4,1831,Trujillo,Catálogo,196,July,Friday,2027-07
+914,2027-07-03,Perfume,Belleza,97,3,1316,Lima,Tienda,291,July,Saturday,2027-07
+915,2027-07-04,Shampoo,Belleza,103,2,1924,Arequipa,Online,206,July,Sunday,2027-07
+916,2027-07-05,Loción,Cuidado Personal,132,1,1294,Lima,Tienda,132,July,Monday,2027-07
+917,2027-07-06,Labial,Cuidado Personal,44,2,1639,Arequipa,Online,88,July,Tuesday,2027-07
+918,2027-07-07,Perfume,Cuidado Personal,107,1,1855,Arequipa,Catálogo,107,July,Wednesday,2027-07
+919,2027-07-08,Loción,Cuidado Personal,33,2,1281,Cusco,Catálogo,66,July,Thursday,2027-07
+920,2027-07-09,Shampoo,Belleza,121,3,1016,Arequipa,Online,363,July,Friday,2027-07
+921,2027-07-10,Labial,Cuidado Personal,102,1,1070,Lima,Tienda,102,July,Saturday,2027-07
+922,2027-07-11,Loción,Cuidado Personal,129,3,1268,Lima,Catálogo,387,July,Sunday,2027-07
+923,2027-07-12,Loción,Belleza,38,3,1324,Trujillo,Catálogo,114,July,Monday,2027-07
+924,2027-07-13,Loción,Cuidado Personal,47,1,1793,Lima,Tienda,47,July,Tuesday,2027-07
+925,2027-07-14,Labial,Belleza,90,1,1304,Trujillo,Tienda,90,July,Wednesday,2027-07
+926,2027-07-15,Labial,Cuidado Personal,82,4,1450,Arequipa,Online,328,July,Thursday,2027-07
+927,2027-07-16,Crema Facial,Cuidado Personal,92,4,1006,Lima,Tienda,368,July,Friday,2027-07
+928,2027-07-17,Shampoo,Belleza,143,4,1313,Arequipa,Tienda,572,July,Saturday,2027-07
+929,2027-07-18,Perfume,Belleza,138,3,1816,Lima,Tienda,414,July,Sunday,2027-07
+930,2027-07-19,Loción,Cuidado Personal,140,3,1102,Lima,Online,420,July,Monday,2027-07
+931,2027-07-20,Crema Facial,Cuidado Personal,38,4,1820,Trujillo,Online,152,July,Tuesday,2027-07
+932,2027-07-21,Perfume,Cuidado Personal,139,3,1192,Arequipa,Catálogo,417,July,Wednesday,2027-07
+933,2027-07-22,Crema Facial,Belleza,80,3,1752,Lima,Online,240,July,Thursday,2027-07
+934,2027-07-23,Labial,Cuidado Personal,49,1,1573,Cusco,Catálogo,49,July,Friday,2027-07
+935,2027-07-24,Loción,Belleza,28,1,1528,Arequipa,Tienda,28,July,Saturday,2027-07
+936,2027-07-25,Perfume,Belleza,83,3,1170,Arequipa,Catálogo,249,July,Sunday,2027-07
+937,2027-07-26,Perfume,Cuidado Personal,139,4,1536,Arequipa,Catálogo,556,July,Monday,2027-07
+938,2027-07-27,Perfume,Belleza,71,2,1250,Trujillo,Tienda,142,July,Tuesday,2027-07
+939,2027-07-28,Perfume,Cuidado Personal,108,4,1764,Cusco,Catálogo,432,July,Wednesday,2027-07
+940,2027-07-29,Perfume,Cuidado Personal,72,2,1386,Arequipa,Online,144,July,Thursday,2027-07
+941,2027-07-30,Crema Facial,Cuidado Personal,97,4,1206,Lima,Online,388,July,Friday,2027-07
+942,2027-07-31,Loción,Cuidado Personal,60,1,1540,Lima,Online,60,July,Saturday,2027-07
+943,2027-08-01,Labial,Cuidado Personal,87,3,1628,Trujillo,Online,261,August,Sunday,2027-08
+944,2027-08-02,Labial,Belleza,27,3,1415,Lima,Catálogo,81,August,Monday,2027-08
+945,2027-08-03,Labial,Belleza,21,1,1793,Arequipa,Catálogo,21,August,Tuesday,2027-08
+946,2027-08-04,Labial,Cuidado Personal,124,2,1379,Lima,Tienda,248,August,Wednesday,2027-08
+947,2027-08-05,Crema Facial,Cuidado Personal,144,2,1143,Arequipa,Catálogo,288,August,Thursday,2027-08
+948,2027-08-06,Shampoo,Belleza,129,2,1024,Lima,Catálogo,258,August,Friday,2027-08
+949,2027-08-07,Loción,Belleza,105,1,1821,Cusco,Catálogo,105,August,Saturday,2027-08
+950,2027-08-08,Perfume,Belleza,139,2,1667,Trujillo,Tienda,278,August,Sunday,2027-08
+951,2027-08-09,Shampoo,Belleza,146,1,1072,Trujillo,Online,146,August,Monday,2027-08
+952,2027-08-10,Labial,Cuidado Personal,35,4,1631,Cusco,Catálogo,140,August,Tuesday,2027-08
+953,2027-08-11,Shampoo,Cuidado Personal,81,4,1823,Cusco,Tienda,324,August,Wednesday,2027-08
+954,2027-08-12,Loción,Belleza,132,1,1832,Trujillo,Tienda,132,August,Thursday,2027-08
+955,2027-08-13,Perfume,Cuidado Personal,31,3,1092,Cusco,Tienda,93,August,Friday,2027-08
+956,2027-08-14,Perfume,Belleza,54,4,1504,Arequipa,Online,216,August,Saturday,2027-08
+957,2027-08-15,Loción,Cuidado Personal,30,2,1597,Lima,Catálogo,60,August,Sunday,2027-08
+958,2027-08-16,Loción,Belleza,83,1,1335,Trujillo,Tienda,83,August,Monday,2027-08
+959,2027-08-17,Labial,Cuidado Personal,69,2,1424,Cusco,Online,138,August,Tuesday,2027-08
+960,2027-08-18,Perfume,Belleza,88,2,1498,Arequipa,Tienda,176,August,Wednesday,2027-08
+961,2027-08-19,Shampoo,Belleza,67,3,1363,Trujillo,Tienda,201,August,Thursday,2027-08
+962,2027-08-20,Crema Facial,Cuidado Personal,39,2,1946,Cusco,Tienda,78,August,Friday,2027-08
+963,2027-08-21,Crema Facial,Belleza,120,3,1629,Trujillo,Tienda,360,August,Saturday,2027-08
+964,2027-08-22,Loción,Cuidado Personal,87,4,1744,Cusco,Tienda,348,August,Sunday,2027-08
+965,2027-08-23,Labial,Cuidado Personal,54,1,1198,Trujillo,Online,54,August,Monday,2027-08
+966,2027-08-24,Crema Facial,Belleza,84,2,1717,Arequipa,Catálogo,168,August,Tuesday,2027-08
+967,2027-08-25,Perfume,Cuidado Personal,27,1,1412,Arequipa,Catálogo,27,August,Wednesday,2027-08
+968,2027-08-26,Loción,Cuidado Personal,64,2,1338,Lima,Catálogo,128,August,Thursday,2027-08
+969,2027-08-27,Shampoo,Cuidado Personal,106,1,1658,Trujillo,Catálogo,106,August,Friday,2027-08
+970,2027-08-28,Loción,Cuidado Personal,95,2,1961,Lima,Online,190,August,Saturday,2027-08
+971,2027-08-29,Shampoo,Cuidado Personal,95,2,1936,Trujillo,Online,190,August,Sunday,2027-08
+972,2027-08-30,Loción,Belleza,66,2,1428,Cusco,Online,132,August,Monday,2027-08
+973,2027-08-31,Loción,Cuidado Personal,34,2,1782,Cusco,Tienda,68,August,Tuesday,2027-08
+974,2027-09-01,Loción,Cuidado Personal,124,2,1898,Lima,Tienda,248,September,Wednesday,2027-09
+975,2027-09-02,Shampoo,Cuidado Personal,45,2,1138,Trujillo,Tienda,90,September,Thursday,2027-09
+976,2027-09-03,Shampoo,Cuidado Personal,71,2,1692,Lima,Catálogo,142,September,Friday,2027-09
+977,2027-09-04,Loción,Cuidado Personal,112,2,1941,Arequipa,Tienda,224,September,Saturday,2027-09
+978,2027-09-05,Crema Facial,Belleza,40,2,1541,Lima,Catálogo,80,September,Sunday,2027-09
+979,2027-09-06,Labial,Cuidado Personal,70,1,1056,Lima,Tienda,70,September,Monday,2027-09
+980,2027-09-07,Labial,Belleza,57,3,1231,Cusco,Catálogo,171,September,Tuesday,2027-09
+981,2027-09-08,Labial,Belleza,39,2,1657,Lima,Tienda,78,September,Wednesday,2027-09
+982,2027-09-09,Shampoo,Belleza,74,3,1434,Trujillo,Tienda,222,September,Thursday,2027-09
+983,2027-09-10,Shampoo,Belleza,111,2,1383,Cusco,Online,222,September,Friday,2027-09
+984,2027-09-11,Crema Facial,Cuidado Personal,47,2,1559,Lima,Tienda,94,September,Saturday,2027-09
+985,2027-09-12,Labial,Belleza,23,1,1193,Arequipa,Tienda,23,September,Sunday,2027-09
+986,2027-09-13,Labial,Belleza,95,4,1735,Lima,Online,380,September,Monday,2027-09
+987,2027-09-14,Loción,Cuidado Personal,86,4,1647,Lima,Catálogo,344,September,Tuesday,2027-09
+988,2027-09-15,Shampoo,Cuidado Personal,105,1,1533,Lima,Online,105,September,Wednesday,2027-09
+989,2027-09-16,Labial,Cuidado Personal,110,3,1517,Cusco,Online,330,September,Thursday,2027-09
+990,2027-09-17,Crema Facial,Belleza,124,4,1715,Trujillo,Catálogo,496,September,Friday,2027-09
+991,2027-09-18,Crema Facial,Cuidado Personal,20,1,1750,Arequipa,Tienda,20,September,Saturday,2027-09
+992,2027-09-19,Labial,Cuidado Personal,91,1,1184,Lima,Catálogo,91,September,Sunday,2027-09
+993,2027-09-20,Shampoo,Belleza,106,4,1871,Trujillo,Tienda,424,September,Monday,2027-09
+994,2027-09-21,Crema Facial,Cuidado Personal,25,3,1291,Trujillo,Tienda,75,September,Tuesday,2027-09
+995,2027-09-22,Loción,Cuidado Personal,80,1,1334,Cusco,Catálogo,80,September,Wednesday,2027-09
+996,2027-09-23,Crema Facial,Cuidado Personal,31,2,1731,Arequipa,Online,62,September,Thursday,2027-09
+997,2027-09-24,Perfume,Cuidado Personal,25,3,1115,Cusco,Catálogo,75,September,Friday,2027-09
+998,2027-09-25,Perfume,Belleza,46,3,1824,Trujillo,Tienda,138,September,Saturday,2027-09
+999,2027-09-26,Shampoo,Cuidado Personal,143,4,1048,Trujillo,Catálogo,572,September,Sunday,2027-09
+1000,2027-09-27,Labial,Cuidado Personal,125,4,1684,Trujillo,Catálogo,500,September,Monday,2027-09
